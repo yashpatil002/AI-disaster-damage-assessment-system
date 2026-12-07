@@ -1,0 +1,132 @@
+[
+  {
+    "feature": "Project structure complete",
+    "status": "PASS",
+    "note": "documentation files present"
+  },
+  {
+    "feature": "Real datasets downloaded",
+    "status": "PASS",
+    "note": "xBD 602 post images, Sen1Floods11 446 chips"
+  },
+  {
+    "feature": "Flood segmentation model trained",
+    "status": "PASS",
+    "note": "ai_models\\flood_segmentation\\weights\\flood_unet.pt"
+  },
+  {
+    "feature": "Building detection model trained",
+    "status": "PASS",
+    "note": "ai_models\\building_detection\\weights\\building_yolov8n.pt"
+  },
+  {
+    "feature": "Damage classification model trained",
+    "status": "PASS",
+    "note": "ai_models\\damage_classification\\weights\\damage_resnet18.pt"
+  },
+  {
+    "feature": "Measured evaluation metrics recorded",
+    "status": "PASS",
+    "note": "flood: 10 metrics, detection: 4 metrics, damage: 8 metrics"
+  },
+  {
+    "feature": "GET /api/health",
+    "status": "PASS",
+    "note": "status 200"
+  },
+  {
+    "feature": "GET /api/assessments",
+    "status": "PASS",
+    "note": "status 200"
+  },
+  {
+    "feature": "GET /api/dashboard/stats",
+    "status": "PASS",
+    "note": "status 200, has_data=True"
+  },
+  {
+    "feature": "GET /api/reports",
+    "status": "PASS",
+    "note": "status 200"
+  },
+  {
+    "feature": "Invalid upload rejected",
+    "status": "PASS",
+    "note": "status 415"
+  },
+  {
+    "feature": "POST /api/assessments/upload",
+    "status": "PASS",
+    "note": "assessment 12"
+  },
+  {
+    "feature": "POST /api/assessments/analyze",
+    "status": "PASS",
+    "note": "status 200"
+  },
+  {
+    "feature": "GET /api/assessments/{id}",
+    "status": "PASS",
+    "note": "status 200, state=completed"
+  },
+  {
+    "feature": "Floodwater segmentation output",
+    "status": "PASS",
+    "note": "coverage 0.0%"
+  },
+  {
+    "feature": "Building detection output",
+    "status": "PASS",
+    "note": "6 buildings"
+  },
+  {
+    "feature": "Building damage classification output",
+    "status": "PASS",
+    "note": "6 classified buildings"
+  },
+  {
+    "feature": "Damage severity assessment",
+    "status": "PASS",
+    "note": "Low (4.88)"
+  },
+  {
+    "feature": "Model confidence & uncertainty",
+    "status": "PASS",
+    "note": "confidence 0.6523"
+  },
+  {
+    "feature": "Visual artefacts produced",
+    "status": "PASS",
+    "note": "original, segmentation, detection, annotated, heatmap, mask"
+  },
+  {
+    "feature": "Grad-CAM explanations",
+    "status": "PASS",
+    "note": "3 explanations"
+  },
+  {
+    "feature": "POST /api/reports/generate/{id}",
+    "status": "PASS",
+    "note": "FDA-20261112-9CE770.pdf"
+  },
+  {
+    "feature": "GET /api/reports/{id}/download",
+    "status": "PASS",
+    "note": "status 200, 625822 bytes, PDF=True"
+  },
+  {
+    "feature": "DELETE /api/assessments/{id}",
+    "status": "PASS",
+    "note": "deleted=200, afterwards=404"
+  },
+  {
+    "feature": "POST /api/assessments/compare",
+    "status": "PASS",
+    "note": "status 200, changed 19.09%"
+  },
+  {
+    "feature": "Frontend production build",
+    "status": "PASS",
+    "note": "frontend/dist/index.html"
+  }
+]

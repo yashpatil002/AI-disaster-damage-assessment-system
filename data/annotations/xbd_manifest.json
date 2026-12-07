@@ -1,0 +1,2990 @@
+{
+  "train": {
+    "hurricane-harvey_00000018_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000018_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000018_post_disaster.txt",
+      "n_buildings": 262,
+      "event": "hurricane-harvey_00000018_post"
+    },
+    "hurricane-harvey_00000033_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000033_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000033_post_disaster.txt",
+      "n_buildings": 25,
+      "event": "hurricane-harvey_00000033_post"
+    },
+    "hurricane-harvey_00000062_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000062_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000062_post_disaster.txt",
+      "n_buildings": 21,
+      "event": "hurricane-harvey_00000062_post"
+    },
+    "hurricane-harvey_00000097_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000097_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000097_post_disaster.txt",
+      "n_buildings": 7,
+      "event": "hurricane-harvey_00000097_post"
+    },
+    "hurricane-harvey_00000112_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000112_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000112_post_disaster.txt",
+      "n_buildings": 218,
+      "event": "hurricane-harvey_00000112_post"
+    },
+    "hurricane-harvey_00000120_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000120_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000120_post_disaster.txt",
+      "n_buildings": 51,
+      "event": "hurricane-harvey_00000120_post"
+    },
+    "hurricane-harvey_00000127_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000127_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000127_post_disaster.txt",
+      "n_buildings": 55,
+      "event": "hurricane-harvey_00000127_post"
+    },
+    "hurricane-harvey_00000135_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000135_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000135_post_disaster.txt",
+      "n_buildings": 80,
+      "event": "hurricane-harvey_00000135_post"
+    },
+    "hurricane-harvey_00000139_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000139_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000139_post_disaster.txt",
+      "n_buildings": 52,
+      "event": "hurricane-harvey_00000139_post"
+    },
+    "hurricane-harvey_00000182_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000182_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000182_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "hurricane-harvey_00000182_post"
+    },
+    "hurricane-harvey_00000185_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000185_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000185_post_disaster.txt",
+      "n_buildings": 4,
+      "event": "hurricane-harvey_00000185_post"
+    },
+    "hurricane-harvey_00000211_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000211_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000211_post_disaster.txt",
+      "n_buildings": 4,
+      "event": "hurricane-harvey_00000211_post"
+    },
+    "hurricane-harvey_00000225_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000225_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000225_post_disaster.txt",
+      "n_buildings": 47,
+      "event": "hurricane-harvey_00000225_post"
+    },
+    "hurricane-harvey_00000227_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000227_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000227_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "hurricane-harvey_00000227_post"
+    },
+    "hurricane-harvey_00000250_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000250_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000250_post_disaster.txt",
+      "n_buildings": 143,
+      "event": "hurricane-harvey_00000250_post"
+    },
+    "hurricane-harvey_00000259_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000259_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000259_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "hurricane-harvey_00000259_post"
+    },
+    "hurricane-harvey_00000340_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000340_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000340_post_disaster.txt",
+      "n_buildings": 104,
+      "event": "hurricane-harvey_00000340_post"
+    },
+    "hurricane-harvey_00000370_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000370_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000370_post_disaster.txt",
+      "n_buildings": 38,
+      "event": "hurricane-harvey_00000370_post"
+    },
+    "hurricane-harvey_00000377_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000377_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000377_post_disaster.txt",
+      "n_buildings": 147,
+      "event": "hurricane-harvey_00000377_post"
+    },
+    "hurricane-harvey_00000407_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000407_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000407_post_disaster.txt",
+      "n_buildings": 38,
+      "event": "hurricane-harvey_00000407_post"
+    },
+    "hurricane-harvey_00000415_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000415_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000415_post_disaster.txt",
+      "n_buildings": 189,
+      "event": "hurricane-harvey_00000415_post"
+    },
+    "hurricane-harvey_00000445_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000445_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000445_post_disaster.txt",
+      "n_buildings": 128,
+      "event": "hurricane-harvey_00000445_post"
+    },
+    "hurricane-harvey_00000458_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000458_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000458_post_disaster.txt",
+      "n_buildings": 83,
+      "event": "hurricane-harvey_00000458_post"
+    },
+    "hurricane-harvey_00000465_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000465_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000465_post_disaster.txt",
+      "n_buildings": 195,
+      "event": "hurricane-harvey_00000465_post"
+    },
+    "hurricane-harvey_00000466_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000466_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000466_post_disaster.txt",
+      "n_buildings": 14,
+      "event": "hurricane-harvey_00000466_post"
+    },
+    "hurricane-harvey_00000468_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000468_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000468_post_disaster.txt",
+      "n_buildings": 97,
+      "event": "hurricane-harvey_00000468_post"
+    },
+    "hurricane-harvey_00000476_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000476_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000476_post_disaster.txt",
+      "n_buildings": 254,
+      "event": "hurricane-harvey_00000476_post"
+    },
+    "hurricane-harvey_00000516_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000516_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000516_post_disaster.txt",
+      "n_buildings": 23,
+      "event": "hurricane-harvey_00000516_post"
+    },
+    "hurricane-michael_00000022_post_disaster": {
+      "image": "test/images/hurricane-michael_00000022_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000022_post_disaster.txt",
+      "n_buildings": 25,
+      "event": "hurricane-michael_00000022_post"
+    },
+    "hurricane-michael_00000030_post_disaster": {
+      "image": "test/images/hurricane-michael_00000030_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000030_post_disaster.txt",
+      "n_buildings": 80,
+      "event": "hurricane-michael_00000030_post"
+    },
+    "hurricane-michael_00000057_post_disaster": {
+      "image": "test/images/hurricane-michael_00000057_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000057_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "hurricane-michael_00000057_post"
+    },
+    "hurricane-michael_00000071_post_disaster": {
+      "image": "test/images/hurricane-michael_00000071_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000071_post_disaster.txt",
+      "n_buildings": 22,
+      "event": "hurricane-michael_00000071_post"
+    },
+    "hurricane-michael_00000079_post_disaster": {
+      "image": "test/images/hurricane-michael_00000079_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000079_post_disaster.txt",
+      "n_buildings": 69,
+      "event": "hurricane-michael_00000079_post"
+    },
+    "hurricane-michael_00000089_post_disaster": {
+      "image": "test/images/hurricane-michael_00000089_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000089_post_disaster.txt",
+      "n_buildings": 19,
+      "event": "hurricane-michael_00000089_post"
+    },
+    "hurricane-michael_00000091_post_disaster": {
+      "image": "test/images/hurricane-michael_00000091_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000091_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "hurricane-michael_00000091_post"
+    },
+    "hurricane-michael_00000105_post_disaster": {
+      "image": "test/images/hurricane-michael_00000105_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000105_post_disaster.txt",
+      "n_buildings": 8,
+      "event": "hurricane-michael_00000105_post"
+    },
+    "hurricane-michael_00000113_post_disaster": {
+      "image": "test/images/hurricane-michael_00000113_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000113_post_disaster.txt",
+      "n_buildings": 40,
+      "event": "hurricane-michael_00000113_post"
+    },
+    "hurricane-michael_00000123_post_disaster": {
+      "image": "test/images/hurricane-michael_00000123_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000123_post_disaster.txt",
+      "n_buildings": 66,
+      "event": "hurricane-michael_00000123_post"
+    },
+    "hurricane-michael_00000139_post_disaster": {
+      "image": "test/images/hurricane-michael_00000139_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000139_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "hurricane-michael_00000139_post"
+    },
+    "hurricane-michael_00000168_post_disaster": {
+      "image": "test/images/hurricane-michael_00000168_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000168_post_disaster.txt",
+      "n_buildings": 58,
+      "event": "hurricane-michael_00000168_post"
+    },
+    "hurricane-michael_00000169_post_disaster": {
+      "image": "test/images/hurricane-michael_00000169_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000169_post_disaster.txt",
+      "n_buildings": 25,
+      "event": "hurricane-michael_00000169_post"
+    },
+    "hurricane-michael_00000179_post_disaster": {
+      "image": "test/images/hurricane-michael_00000179_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000179_post_disaster.txt",
+      "n_buildings": 36,
+      "event": "hurricane-michael_00000179_post"
+    },
+    "hurricane-michael_00000193_post_disaster": {
+      "image": "test/images/hurricane-michael_00000193_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000193_post_disaster.txt",
+      "n_buildings": 31,
+      "event": "hurricane-michael_00000193_post"
+    },
+    "hurricane-michael_00000242_post_disaster": {
+      "image": "test/images/hurricane-michael_00000242_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000242_post_disaster.txt",
+      "n_buildings": 50,
+      "event": "hurricane-michael_00000242_post"
+    },
+    "hurricane-michael_00000256_post_disaster": {
+      "image": "test/images/hurricane-michael_00000256_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000256_post_disaster.txt",
+      "n_buildings": 49,
+      "event": "hurricane-michael_00000256_post"
+    },
+    "hurricane-michael_00000277_post_disaster": {
+      "image": "test/images/hurricane-michael_00000277_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000277_post_disaster.txt",
+      "n_buildings": 12,
+      "event": "hurricane-michael_00000277_post"
+    },
+    "hurricane-michael_00000342_post_disaster": {
+      "image": "test/images/hurricane-michael_00000342_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000342_post_disaster.txt",
+      "n_buildings": 18,
+      "event": "hurricane-michael_00000342_post"
+    },
+    "hurricane-michael_00000352_post_disaster": {
+      "image": "test/images/hurricane-michael_00000352_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000352_post_disaster.txt",
+      "n_buildings": 21,
+      "event": "hurricane-michael_00000352_post"
+    },
+    "hurricane-michael_00000378_post_disaster": {
+      "image": "test/images/hurricane-michael_00000378_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000378_post_disaster.txt",
+      "n_buildings": 41,
+      "event": "hurricane-michael_00000378_post"
+    },
+    "hurricane-michael_00000518_post_disaster": {
+      "image": "test/images/hurricane-michael_00000518_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000518_post_disaster.txt",
+      "n_buildings": 152,
+      "event": "hurricane-michael_00000518_post"
+    },
+    "hurricane-michael_00000526_post_disaster": {
+      "image": "test/images/hurricane-michael_00000526_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000526_post_disaster.txt",
+      "n_buildings": 78,
+      "event": "hurricane-michael_00000526_post"
+    },
+    "mexico-earthquake_00000005_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000005_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000005_post_disaster.txt",
+      "n_buildings": 284,
+      "event": "mexico-earthquake_00000005_post"
+    },
+    "mexico-earthquake_00000006_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000006_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000006_post_disaster.txt",
+      "n_buildings": 603,
+      "event": "mexico-earthquake_00000006_post"
+    },
+    "mexico-earthquake_00000010_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000010_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000010_post_disaster.txt",
+      "n_buildings": 260,
+      "event": "mexico-earthquake_00000010_post"
+    },
+    "mexico-earthquake_00000012_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000012_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000012_post_disaster.txt",
+      "n_buildings": 236,
+      "event": "mexico-earthquake_00000012_post"
+    },
+    "mexico-earthquake_00000022_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000022_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000022_post_disaster.txt",
+      "n_buildings": 113,
+      "event": "mexico-earthquake_00000022_post"
+    },
+    "mexico-earthquake_00000025_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000025_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000025_post_disaster.txt",
+      "n_buildings": 98,
+      "event": "mexico-earthquake_00000025_post"
+    },
+    "mexico-earthquake_00000028_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000028_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000028_post_disaster.txt",
+      "n_buildings": 151,
+      "event": "mexico-earthquake_00000028_post"
+    },
+    "mexico-earthquake_00000058_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000058_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000058_post_disaster.txt",
+      "n_buildings": 665,
+      "event": "mexico-earthquake_00000058_post"
+    },
+    "mexico-earthquake_00000061_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000061_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000061_post_disaster.txt",
+      "n_buildings": 384,
+      "event": "mexico-earthquake_00000061_post"
+    },
+    "mexico-earthquake_00000063_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000063_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000063_post_disaster.txt",
+      "n_buildings": 582,
+      "event": "mexico-earthquake_00000063_post"
+    },
+    "mexico-earthquake_00000065_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000065_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000065_post_disaster.txt",
+      "n_buildings": 292,
+      "event": "mexico-earthquake_00000065_post"
+    },
+    "mexico-earthquake_00000069_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000069_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000069_post_disaster.txt",
+      "n_buildings": 333,
+      "event": "mexico-earthquake_00000069_post"
+    },
+    "mexico-earthquake_00000080_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000080_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000080_post_disaster.txt",
+      "n_buildings": 214,
+      "event": "mexico-earthquake_00000080_post"
+    },
+    "mexico-earthquake_00000090_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000090_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000090_post_disaster.txt",
+      "n_buildings": 155,
+      "event": "mexico-earthquake_00000090_post"
+    },
+    "mexico-earthquake_00000094_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000094_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000094_post_disaster.txt",
+      "n_buildings": 542,
+      "event": "mexico-earthquake_00000094_post"
+    },
+    "mexico-earthquake_00000109_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000109_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000109_post_disaster.txt",
+      "n_buildings": 45,
+      "event": "mexico-earthquake_00000109_post"
+    },
+    "mexico-earthquake_00000113_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000113_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000113_post_disaster.txt",
+      "n_buildings": 75,
+      "event": "mexico-earthquake_00000113_post"
+    },
+    "mexico-earthquake_00000121_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000121_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000121_post_disaster.txt",
+      "n_buildings": 486,
+      "event": "mexico-earthquake_00000121_post"
+    },
+    "mexico-earthquake_00000124_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000124_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000124_post_disaster.txt",
+      "n_buildings": 339,
+      "event": "mexico-earthquake_00000124_post"
+    },
+    "mexico-earthquake_00000131_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000131_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000131_post_disaster.txt",
+      "n_buildings": 358,
+      "event": "mexico-earthquake_00000131_post"
+    },
+    "mexico-earthquake_00000135_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000135_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000135_post_disaster.txt",
+      "n_buildings": 512,
+      "event": "mexico-earthquake_00000135_post"
+    },
+    "mexico-earthquake_00000139_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000139_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000139_post_disaster.txt",
+      "n_buildings": 362,
+      "event": "mexico-earthquake_00000139_post"
+    },
+    "mexico-earthquake_00000161_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000161_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000161_post_disaster.txt",
+      "n_buildings": 283,
+      "event": "mexico-earthquake_00000161_post"
+    },
+    "mexico-earthquake_00000174_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000174_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000174_post_disaster.txt",
+      "n_buildings": 174,
+      "event": "mexico-earthquake_00000174_post"
+    },
+    "mexico-earthquake_00000178_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000178_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000178_post_disaster.txt",
+      "n_buildings": 124,
+      "event": "mexico-earthquake_00000178_post"
+    },
+    "mexico-earthquake_00000187_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000187_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000187_post_disaster.txt",
+      "n_buildings": 258,
+      "event": "mexico-earthquake_00000187_post"
+    },
+    "mexico-earthquake_00000190_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000190_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000190_post_disaster.txt",
+      "n_buildings": 28,
+      "event": "mexico-earthquake_00000190_post"
+    },
+    "midwest-flooding_00000000_post_disaster": {
+      "image": "test/images/midwest-flooding_00000000_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000000_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "midwest-flooding_00000000_post"
+    },
+    "midwest-flooding_00000011_post_disaster": {
+      "image": "test/images/midwest-flooding_00000011_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000011_post_disaster.txt",
+      "n_buildings": 70,
+      "event": "midwest-flooding_00000011_post"
+    },
+    "midwest-flooding_00000026_post_disaster": {
+      "image": "test/images/midwest-flooding_00000026_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000026_post_disaster.txt",
+      "n_buildings": 108,
+      "event": "midwest-flooding_00000026_post"
+    },
+    "midwest-flooding_00000048_post_disaster": {
+      "image": "test/images/midwest-flooding_00000048_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000048_post_disaster.txt",
+      "n_buildings": 162,
+      "event": "midwest-flooding_00000048_post"
+    },
+    "midwest-flooding_00000050_post_disaster": {
+      "image": "test/images/midwest-flooding_00000050_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000050_post_disaster.txt",
+      "n_buildings": 338,
+      "event": "midwest-flooding_00000050_post"
+    },
+    "midwest-flooding_00000072_post_disaster": {
+      "image": "test/images/midwest-flooding_00000072_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000072_post_disaster.txt",
+      "n_buildings": 198,
+      "event": "midwest-flooding_00000072_post"
+    },
+    "midwest-flooding_00000128_post_disaster": {
+      "image": "test/images/midwest-flooding_00000128_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000128_post_disaster.txt",
+      "n_buildings": 9,
+      "event": "midwest-flooding_00000128_post"
+    },
+    "midwest-flooding_00000142_post_disaster": {
+      "image": "test/images/midwest-flooding_00000142_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000142_post_disaster.txt",
+      "n_buildings": 6,
+      "event": "midwest-flooding_00000142_post"
+    },
+    "midwest-flooding_00000232_post_disaster": {
+      "image": "test/images/midwest-flooding_00000232_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000232_post_disaster.txt",
+      "n_buildings": 6,
+      "event": "midwest-flooding_00000232_post"
+    },
+    "midwest-flooding_00000248_post_disaster": {
+      "image": "test/images/midwest-flooding_00000248_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000248_post_disaster.txt",
+      "n_buildings": 81,
+      "event": "midwest-flooding_00000248_post"
+    },
+    "midwest-flooding_00000271_post_disaster": {
+      "image": "test/images/midwest-flooding_00000271_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000271_post_disaster.txt",
+      "n_buildings": 51,
+      "event": "midwest-flooding_00000271_post"
+    },
+    "midwest-flooding_00000324_post_disaster": {
+      "image": "test/images/midwest-flooding_00000324_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000324_post_disaster.txt",
+      "n_buildings": 2,
+      "event": "midwest-flooding_00000324_post"
+    },
+    "midwest-flooding_00000332_post_disaster": {
+      "image": "test/images/midwest-flooding_00000332_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000332_post_disaster.txt",
+      "n_buildings": 4,
+      "event": "midwest-flooding_00000332_post"
+    },
+    "midwest-flooding_00000334_post_disaster": {
+      "image": "test/images/midwest-flooding_00000334_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000334_post_disaster.txt",
+      "n_buildings": 14,
+      "event": "midwest-flooding_00000334_post"
+    },
+    "midwest-flooding_00000335_post_disaster": {
+      "image": "test/images/midwest-flooding_00000335_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000335_post_disaster.txt",
+      "n_buildings": 13,
+      "event": "midwest-flooding_00000335_post"
+    },
+    "midwest-flooding_00000344_post_disaster": {
+      "image": "test/images/midwest-flooding_00000344_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000344_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "midwest-flooding_00000344_post"
+    },
+    "midwest-flooding_00000396_post_disaster": {
+      "image": "test/images/midwest-flooding_00000396_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000396_post_disaster.txt",
+      "n_buildings": 9,
+      "event": "midwest-flooding_00000396_post"
+    },
+    "midwest-flooding_00000409_post_disaster": {
+      "image": "test/images/midwest-flooding_00000409_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000409_post_disaster.txt",
+      "n_buildings": 25,
+      "event": "midwest-flooding_00000409_post"
+    },
+    "midwest-flooding_00000412_post_disaster": {
+      "image": "test/images/midwest-flooding_00000412_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000412_post_disaster.txt",
+      "n_buildings": 34,
+      "event": "midwest-flooding_00000412_post"
+    },
+    "hurricane-harvey_00000000_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000000_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000000_post_disaster.txt",
+      "n_buildings": 30,
+      "event": "hurricane-harvey_00000000_post"
+    },
+    "hurricane-harvey_00000010_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000010_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000010_post_disaster.txt",
+      "n_buildings": 51,
+      "event": "hurricane-harvey_00000010_post"
+    },
+    "hurricane-harvey_00000016_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000016_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000016_post_disaster.txt",
+      "n_buildings": 39,
+      "event": "hurricane-harvey_00000016_post"
+    },
+    "hurricane-harvey_00000019_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000019_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000019_post_disaster.txt",
+      "n_buildings": 16,
+      "event": "hurricane-harvey_00000019_post"
+    },
+    "hurricane-harvey_00000025_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000025_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000025_post_disaster.txt",
+      "n_buildings": 156,
+      "event": "hurricane-harvey_00000025_post"
+    },
+    "hurricane-harvey_00000030_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000030_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000030_post_disaster.txt",
+      "n_buildings": 88,
+      "event": "hurricane-harvey_00000030_post"
+    },
+    "hurricane-harvey_00000051_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000051_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000051_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "hurricane-harvey_00000051_post"
+    },
+    "hurricane-harvey_00000055_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000055_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000055_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "hurricane-harvey_00000055_post"
+    },
+    "hurricane-harvey_00000072_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000072_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000072_post_disaster.txt",
+      "n_buildings": 9,
+      "event": "hurricane-harvey_00000072_post"
+    },
+    "hurricane-harvey_00000113_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000113_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000113_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "hurricane-harvey_00000113_post"
+    },
+    "hurricane-harvey_00000141_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000141_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000141_post_disaster.txt",
+      "n_buildings": 12,
+      "event": "hurricane-harvey_00000141_post"
+    },
+    "hurricane-harvey_00000144_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000144_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000144_post_disaster.txt",
+      "n_buildings": 12,
+      "event": "hurricane-harvey_00000144_post"
+    },
+    "hurricane-harvey_00000152_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000152_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000152_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "hurricane-harvey_00000152_post"
+    },
+    "hurricane-harvey_00000153_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000153_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000153_post_disaster.txt",
+      "n_buildings": 57,
+      "event": "hurricane-harvey_00000153_post"
+    },
+    "hurricane-harvey_00000159_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000159_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000159_post_disaster.txt",
+      "n_buildings": 128,
+      "event": "hurricane-harvey_00000159_post"
+    },
+    "hurricane-harvey_00000169_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000169_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000169_post_disaster.txt",
+      "n_buildings": 147,
+      "event": "hurricane-harvey_00000169_post"
+    },
+    "hurricane-harvey_00000174_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000174_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000174_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "hurricane-harvey_00000174_post"
+    },
+    "hurricane-harvey_00000197_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000197_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000197_post_disaster.txt",
+      "n_buildings": 101,
+      "event": "hurricane-harvey_00000197_post"
+    },
+    "hurricane-harvey_00000200_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000200_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000200_post_disaster.txt",
+      "n_buildings": 7,
+      "event": "hurricane-harvey_00000200_post"
+    },
+    "hurricane-harvey_00000205_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000205_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000205_post_disaster.txt",
+      "n_buildings": 82,
+      "event": "hurricane-harvey_00000205_post"
+    },
+    "hurricane-harvey_00000213_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000213_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000213_post_disaster.txt",
+      "n_buildings": 169,
+      "event": "hurricane-harvey_00000213_post"
+    },
+    "hurricane-harvey_00000226_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000226_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000226_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "hurricane-harvey_00000226_post"
+    },
+    "hurricane-harvey_00000232_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000232_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000232_post_disaster.txt",
+      "n_buildings": 2,
+      "event": "hurricane-harvey_00000232_post"
+    },
+    "hurricane-harvey_00000239_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000239_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000239_post_disaster.txt",
+      "n_buildings": 24,
+      "event": "hurricane-harvey_00000239_post"
+    },
+    "hurricane-harvey_00000245_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000245_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000245_post_disaster.txt",
+      "n_buildings": 62,
+      "event": "hurricane-harvey_00000245_post"
+    },
+    "hurricane-harvey_00000257_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000257_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000257_post_disaster.txt",
+      "n_buildings": 9,
+      "event": "hurricane-harvey_00000257_post"
+    },
+    "hurricane-harvey_00000265_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000265_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000265_post_disaster.txt",
+      "n_buildings": 38,
+      "event": "hurricane-harvey_00000265_post"
+    },
+    "hurricane-harvey_00000268_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000268_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000268_post_disaster.txt",
+      "n_buildings": 14,
+      "event": "hurricane-harvey_00000268_post"
+    },
+    "hurricane-harvey_00000270_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000270_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000270_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "hurricane-harvey_00000270_post"
+    },
+    "hurricane-harvey_00000280_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000280_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000280_post_disaster.txt",
+      "n_buildings": 18,
+      "event": "hurricane-harvey_00000280_post"
+    },
+    "hurricane-harvey_00000292_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000292_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000292_post_disaster.txt",
+      "n_buildings": 82,
+      "event": "hurricane-harvey_00000292_post"
+    },
+    "hurricane-harvey_00000319_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000319_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000319_post_disaster.txt",
+      "n_buildings": 15,
+      "event": "hurricane-harvey_00000319_post"
+    },
+    "hurricane-harvey_00000320_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000320_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000320_post_disaster.txt",
+      "n_buildings": 7,
+      "event": "hurricane-harvey_00000320_post"
+    },
+    "hurricane-harvey_00000335_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000335_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000335_post_disaster.txt",
+      "n_buildings": 9,
+      "event": "hurricane-harvey_00000335_post"
+    },
+    "hurricane-harvey_00000344_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000344_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000344_post_disaster.txt",
+      "n_buildings": 18,
+      "event": "hurricane-harvey_00000344_post"
+    },
+    "hurricane-harvey_00000347_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000347_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000347_post_disaster.txt",
+      "n_buildings": 193,
+      "event": "hurricane-harvey_00000347_post"
+    },
+    "hurricane-harvey_00000356_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000356_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000356_post_disaster.txt",
+      "n_buildings": 140,
+      "event": "hurricane-harvey_00000356_post"
+    },
+    "hurricane-harvey_00000358_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000358_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000358_post_disaster.txt",
+      "n_buildings": 157,
+      "event": "hurricane-harvey_00000358_post"
+    },
+    "hurricane-harvey_00000373_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000373_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000373_post_disaster.txt",
+      "n_buildings": 20,
+      "event": "hurricane-harvey_00000373_post"
+    },
+    "hurricane-harvey_00000374_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000374_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000374_post_disaster.txt",
+      "n_buildings": 41,
+      "event": "hurricane-harvey_00000374_post"
+    },
+    "hurricane-harvey_00000379_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000379_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000379_post_disaster.txt",
+      "n_buildings": 134,
+      "event": "hurricane-harvey_00000379_post"
+    },
+    "hurricane-harvey_00000391_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000391_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000391_post_disaster.txt",
+      "n_buildings": 142,
+      "event": "hurricane-harvey_00000391_post"
+    },
+    "hurricane-harvey_00000392_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000392_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000392_post_disaster.txt",
+      "n_buildings": 92,
+      "event": "hurricane-harvey_00000392_post"
+    },
+    "hurricane-harvey_00000396_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000396_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000396_post_disaster.txt",
+      "n_buildings": 63,
+      "event": "hurricane-harvey_00000396_post"
+    },
+    "hurricane-harvey_00000411_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000411_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000411_post_disaster.txt",
+      "n_buildings": 6,
+      "event": "hurricane-harvey_00000411_post"
+    },
+    "hurricane-harvey_00000426_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000426_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000426_post_disaster.txt",
+      "n_buildings": 151,
+      "event": "hurricane-harvey_00000426_post"
+    },
+    "hurricane-harvey_00000431_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000431_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000431_post_disaster.txt",
+      "n_buildings": 200,
+      "event": "hurricane-harvey_00000431_post"
+    },
+    "hurricane-harvey_00000432_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000432_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000432_post_disaster.txt",
+      "n_buildings": 172,
+      "event": "hurricane-harvey_00000432_post"
+    },
+    "hurricane-harvey_00000455_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000455_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000455_post_disaster.txt",
+      "n_buildings": 47,
+      "event": "hurricane-harvey_00000455_post"
+    },
+    "hurricane-harvey_00000461_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000461_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000461_post_disaster.txt",
+      "n_buildings": 159,
+      "event": "hurricane-harvey_00000461_post"
+    },
+    "hurricane-harvey_00000463_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000463_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000463_post_disaster.txt",
+      "n_buildings": 103,
+      "event": "hurricane-harvey_00000463_post"
+    },
+    "hurricane-harvey_00000467_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000467_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000467_post_disaster.txt",
+      "n_buildings": 220,
+      "event": "hurricane-harvey_00000467_post"
+    },
+    "hurricane-harvey_00000472_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000472_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000472_post_disaster.txt",
+      "n_buildings": 108,
+      "event": "hurricane-harvey_00000472_post"
+    },
+    "hurricane-harvey_00000488_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000488_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000488_post_disaster.txt",
+      "n_buildings": 171,
+      "event": "hurricane-harvey_00000488_post"
+    },
+    "hurricane-harvey_00000500_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000500_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000500_post_disaster.txt",
+      "n_buildings": 100,
+      "event": "hurricane-harvey_00000500_post"
+    },
+    "hurricane-harvey_00000515_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000515_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000515_post_disaster.txt",
+      "n_buildings": 30,
+      "event": "hurricane-harvey_00000515_post"
+    },
+    "hurricane-harvey_00000517_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000517_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000517_post_disaster.txt",
+      "n_buildings": 6,
+      "event": "hurricane-harvey_00000517_post"
+    },
+    "hurricane-harvey_00000519_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000519_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000519_post_disaster.txt",
+      "n_buildings": 10,
+      "event": "hurricane-harvey_00000519_post"
+    },
+    "hurricane-harvey_00000520_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000520_post_disaster.png",
+      "labels": "train/labels/hurricane-harvey_00000520_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "hurricane-harvey_00000520_post"
+    },
+    "hurricane-michael_00000008_post_disaster": {
+      "image": "train/images/hurricane-michael_00000008_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000008_post_disaster.txt",
+      "n_buildings": 28,
+      "event": "hurricane-michael_00000008_post"
+    },
+    "hurricane-michael_00000014_post_disaster": {
+      "image": "train/images/hurricane-michael_00000014_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000014_post_disaster.txt",
+      "n_buildings": 102,
+      "event": "hurricane-michael_00000014_post"
+    },
+    "hurricane-michael_00000016_post_disaster": {
+      "image": "train/images/hurricane-michael_00000016_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000016_post_disaster.txt",
+      "n_buildings": 107,
+      "event": "hurricane-michael_00000016_post"
+    },
+    "hurricane-michael_00000024_post_disaster": {
+      "image": "train/images/hurricane-michael_00000024_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000024_post_disaster.txt",
+      "n_buildings": 6,
+      "event": "hurricane-michael_00000024_post"
+    },
+    "hurricane-michael_00000036_post_disaster": {
+      "image": "train/images/hurricane-michael_00000036_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000036_post_disaster.txt",
+      "n_buildings": 31,
+      "event": "hurricane-michael_00000036_post"
+    },
+    "hurricane-michael_00000039_post_disaster": {
+      "image": "train/images/hurricane-michael_00000039_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000039_post_disaster.txt",
+      "n_buildings": 24,
+      "event": "hurricane-michael_00000039_post"
+    },
+    "hurricane-michael_00000045_post_disaster": {
+      "image": "train/images/hurricane-michael_00000045_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000045_post_disaster.txt",
+      "n_buildings": 41,
+      "event": "hurricane-michael_00000045_post"
+    },
+    "hurricane-michael_00000047_post_disaster": {
+      "image": "train/images/hurricane-michael_00000047_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000047_post_disaster.txt",
+      "n_buildings": 9,
+      "event": "hurricane-michael_00000047_post"
+    },
+    "hurricane-michael_00000059_post_disaster": {
+      "image": "train/images/hurricane-michael_00000059_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000059_post_disaster.txt",
+      "n_buildings": 56,
+      "event": "hurricane-michael_00000059_post"
+    },
+    "hurricane-michael_00000061_post_disaster": {
+      "image": "train/images/hurricane-michael_00000061_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000061_post_disaster.txt",
+      "n_buildings": 53,
+      "event": "hurricane-michael_00000061_post"
+    },
+    "hurricane-michael_00000076_post_disaster": {
+      "image": "train/images/hurricane-michael_00000076_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000076_post_disaster.txt",
+      "n_buildings": 54,
+      "event": "hurricane-michael_00000076_post"
+    },
+    "hurricane-michael_00000078_post_disaster": {
+      "image": "train/images/hurricane-michael_00000078_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000078_post_disaster.txt",
+      "n_buildings": 92,
+      "event": "hurricane-michael_00000078_post"
+    },
+    "hurricane-michael_00000098_post_disaster": {
+      "image": "train/images/hurricane-michael_00000098_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000098_post_disaster.txt",
+      "n_buildings": 26,
+      "event": "hurricane-michael_00000098_post"
+    },
+    "hurricane-michael_00000101_post_disaster": {
+      "image": "train/images/hurricane-michael_00000101_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000101_post_disaster.txt",
+      "n_buildings": 21,
+      "event": "hurricane-michael_00000101_post"
+    },
+    "hurricane-michael_00000102_post_disaster": {
+      "image": "train/images/hurricane-michael_00000102_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000102_post_disaster.txt",
+      "n_buildings": 123,
+      "event": "hurricane-michael_00000102_post"
+    },
+    "hurricane-michael_00000104_post_disaster": {
+      "image": "train/images/hurricane-michael_00000104_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000104_post_disaster.txt",
+      "n_buildings": 33,
+      "event": "hurricane-michael_00000104_post"
+    },
+    "hurricane-michael_00000135_post_disaster": {
+      "image": "train/images/hurricane-michael_00000135_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000135_post_disaster.txt",
+      "n_buildings": 59,
+      "event": "hurricane-michael_00000135_post"
+    },
+    "hurricane-michael_00000136_post_disaster": {
+      "image": "train/images/hurricane-michael_00000136_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000136_post_disaster.txt",
+      "n_buildings": 19,
+      "event": "hurricane-michael_00000136_post"
+    },
+    "hurricane-michael_00000143_post_disaster": {
+      "image": "train/images/hurricane-michael_00000143_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000143_post_disaster.txt",
+      "n_buildings": 49,
+      "event": "hurricane-michael_00000143_post"
+    },
+    "hurricane-michael_00000152_post_disaster": {
+      "image": "train/images/hurricane-michael_00000152_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000152_post_disaster.txt",
+      "n_buildings": 89,
+      "event": "hurricane-michael_00000152_post"
+    },
+    "hurricane-michael_00000157_post_disaster": {
+      "image": "train/images/hurricane-michael_00000157_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000157_post_disaster.txt",
+      "n_buildings": 34,
+      "event": "hurricane-michael_00000157_post"
+    },
+    "hurricane-michael_00000167_post_disaster": {
+      "image": "train/images/hurricane-michael_00000167_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000167_post_disaster.txt",
+      "n_buildings": 69,
+      "event": "hurricane-michael_00000167_post"
+    },
+    "hurricane-michael_00000192_post_disaster": {
+      "image": "train/images/hurricane-michael_00000192_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000192_post_disaster.txt",
+      "n_buildings": 138,
+      "event": "hurricane-michael_00000192_post"
+    },
+    "hurricane-michael_00000205_post_disaster": {
+      "image": "train/images/hurricane-michael_00000205_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000205_post_disaster.txt",
+      "n_buildings": 78,
+      "event": "hurricane-michael_00000205_post"
+    },
+    "hurricane-michael_00000239_post_disaster": {
+      "image": "train/images/hurricane-michael_00000239_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000239_post_disaster.txt",
+      "n_buildings": 146,
+      "event": "hurricane-michael_00000239_post"
+    },
+    "hurricane-michael_00000248_post_disaster": {
+      "image": "train/images/hurricane-michael_00000248_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000248_post_disaster.txt",
+      "n_buildings": 30,
+      "event": "hurricane-michael_00000248_post"
+    },
+    "hurricane-michael_00000249_post_disaster": {
+      "image": "train/images/hurricane-michael_00000249_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000249_post_disaster.txt",
+      "n_buildings": 61,
+      "event": "hurricane-michael_00000249_post"
+    },
+    "hurricane-michael_00000273_post_disaster": {
+      "image": "train/images/hurricane-michael_00000273_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000273_post_disaster.txt",
+      "n_buildings": 61,
+      "event": "hurricane-michael_00000273_post"
+    },
+    "hurricane-michael_00000281_post_disaster": {
+      "image": "train/images/hurricane-michael_00000281_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000281_post_disaster.txt",
+      "n_buildings": 138,
+      "event": "hurricane-michael_00000281_post"
+    },
+    "hurricane-michael_00000287_post_disaster": {
+      "image": "train/images/hurricane-michael_00000287_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000287_post_disaster.txt",
+      "n_buildings": 107,
+      "event": "hurricane-michael_00000287_post"
+    },
+    "hurricane-michael_00000290_post_disaster": {
+      "image": "train/images/hurricane-michael_00000290_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000290_post_disaster.txt",
+      "n_buildings": 52,
+      "event": "hurricane-michael_00000290_post"
+    },
+    "hurricane-michael_00000300_post_disaster": {
+      "image": "train/images/hurricane-michael_00000300_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000300_post_disaster.txt",
+      "n_buildings": 29,
+      "event": "hurricane-michael_00000300_post"
+    },
+    "hurricane-michael_00000302_post_disaster": {
+      "image": "train/images/hurricane-michael_00000302_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000302_post_disaster.txt",
+      "n_buildings": 74,
+      "event": "hurricane-michael_00000302_post"
+    },
+    "hurricane-michael_00000303_post_disaster": {
+      "image": "train/images/hurricane-michael_00000303_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000303_post_disaster.txt",
+      "n_buildings": 126,
+      "event": "hurricane-michael_00000303_post"
+    },
+    "hurricane-michael_00000323_post_disaster": {
+      "image": "train/images/hurricane-michael_00000323_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000323_post_disaster.txt",
+      "n_buildings": 25,
+      "event": "hurricane-michael_00000323_post"
+    },
+    "hurricane-michael_00000328_post_disaster": {
+      "image": "train/images/hurricane-michael_00000328_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000328_post_disaster.txt",
+      "n_buildings": 16,
+      "event": "hurricane-michael_00000328_post"
+    },
+    "hurricane-michael_00000337_post_disaster": {
+      "image": "train/images/hurricane-michael_00000337_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000337_post_disaster.txt",
+      "n_buildings": 23,
+      "event": "hurricane-michael_00000337_post"
+    },
+    "hurricane-michael_00000340_post_disaster": {
+      "image": "train/images/hurricane-michael_00000340_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000340_post_disaster.txt",
+      "n_buildings": 80,
+      "event": "hurricane-michael_00000340_post"
+    },
+    "hurricane-michael_00000343_post_disaster": {
+      "image": "train/images/hurricane-michael_00000343_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000343_post_disaster.txt",
+      "n_buildings": 32,
+      "event": "hurricane-michael_00000343_post"
+    },
+    "hurricane-michael_00000347_post_disaster": {
+      "image": "train/images/hurricane-michael_00000347_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000347_post_disaster.txt",
+      "n_buildings": 78,
+      "event": "hurricane-michael_00000347_post"
+    },
+    "hurricane-michael_00000351_post_disaster": {
+      "image": "train/images/hurricane-michael_00000351_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000351_post_disaster.txt",
+      "n_buildings": 49,
+      "event": "hurricane-michael_00000351_post"
+    },
+    "hurricane-michael_00000357_post_disaster": {
+      "image": "train/images/hurricane-michael_00000357_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000357_post_disaster.txt",
+      "n_buildings": 119,
+      "event": "hurricane-michael_00000357_post"
+    },
+    "hurricane-michael_00000359_post_disaster": {
+      "image": "train/images/hurricane-michael_00000359_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000359_post_disaster.txt",
+      "n_buildings": 106,
+      "event": "hurricane-michael_00000359_post"
+    },
+    "hurricane-michael_00000388_post_disaster": {
+      "image": "train/images/hurricane-michael_00000388_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000388_post_disaster.txt",
+      "n_buildings": 81,
+      "event": "hurricane-michael_00000388_post"
+    },
+    "hurricane-michael_00000393_post_disaster": {
+      "image": "train/images/hurricane-michael_00000393_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000393_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "hurricane-michael_00000393_post"
+    },
+    "hurricane-michael_00000402_post_disaster": {
+      "image": "train/images/hurricane-michael_00000402_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000402_post_disaster.txt",
+      "n_buildings": 65,
+      "event": "hurricane-michael_00000402_post"
+    },
+    "hurricane-michael_00000411_post_disaster": {
+      "image": "train/images/hurricane-michael_00000411_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000411_post_disaster.txt",
+      "n_buildings": 51,
+      "event": "hurricane-michael_00000411_post"
+    },
+    "hurricane-michael_00000415_post_disaster": {
+      "image": "train/images/hurricane-michael_00000415_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000415_post_disaster.txt",
+      "n_buildings": 31,
+      "event": "hurricane-michael_00000415_post"
+    },
+    "hurricane-michael_00000416_post_disaster": {
+      "image": "train/images/hurricane-michael_00000416_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000416_post_disaster.txt",
+      "n_buildings": 96,
+      "event": "hurricane-michael_00000416_post"
+    },
+    "hurricane-michael_00000417_post_disaster": {
+      "image": "train/images/hurricane-michael_00000417_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000417_post_disaster.txt",
+      "n_buildings": 136,
+      "event": "hurricane-michael_00000417_post"
+    },
+    "hurricane-michael_00000421_post_disaster": {
+      "image": "train/images/hurricane-michael_00000421_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000421_post_disaster.txt",
+      "n_buildings": 140,
+      "event": "hurricane-michael_00000421_post"
+    },
+    "hurricane-michael_00000427_post_disaster": {
+      "image": "train/images/hurricane-michael_00000427_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000427_post_disaster.txt",
+      "n_buildings": 52,
+      "event": "hurricane-michael_00000427_post"
+    },
+    "hurricane-michael_00000455_post_disaster": {
+      "image": "train/images/hurricane-michael_00000455_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000455_post_disaster.txt",
+      "n_buildings": 67,
+      "event": "hurricane-michael_00000455_post"
+    },
+    "hurricane-michael_00000474_post_disaster": {
+      "image": "train/images/hurricane-michael_00000474_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000474_post_disaster.txt",
+      "n_buildings": 154,
+      "event": "hurricane-michael_00000474_post"
+    },
+    "hurricane-michael_00000475_post_disaster": {
+      "image": "train/images/hurricane-michael_00000475_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000475_post_disaster.txt",
+      "n_buildings": 80,
+      "event": "hurricane-michael_00000475_post"
+    },
+    "hurricane-michael_00000480_post_disaster": {
+      "image": "train/images/hurricane-michael_00000480_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000480_post_disaster.txt",
+      "n_buildings": 94,
+      "event": "hurricane-michael_00000480_post"
+    },
+    "hurricane-michael_00000485_post_disaster": {
+      "image": "train/images/hurricane-michael_00000485_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000485_post_disaster.txt",
+      "n_buildings": 40,
+      "event": "hurricane-michael_00000485_post"
+    },
+    "hurricane-michael_00000492_post_disaster": {
+      "image": "train/images/hurricane-michael_00000492_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000492_post_disaster.txt",
+      "n_buildings": 54,
+      "event": "hurricane-michael_00000492_post"
+    },
+    "hurricane-michael_00000501_post_disaster": {
+      "image": "train/images/hurricane-michael_00000501_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000501_post_disaster.txt",
+      "n_buildings": 107,
+      "event": "hurricane-michael_00000501_post"
+    },
+    "hurricane-michael_00000502_post_disaster": {
+      "image": "train/images/hurricane-michael_00000502_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000502_post_disaster.txt",
+      "n_buildings": 9,
+      "event": "hurricane-michael_00000502_post"
+    },
+    "hurricane-michael_00000511_post_disaster": {
+      "image": "train/images/hurricane-michael_00000511_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000511_post_disaster.txt",
+      "n_buildings": 165,
+      "event": "hurricane-michael_00000511_post"
+    },
+    "hurricane-michael_00000528_post_disaster": {
+      "image": "train/images/hurricane-michael_00000528_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000528_post_disaster.txt",
+      "n_buildings": 119,
+      "event": "hurricane-michael_00000528_post"
+    },
+    "hurricane-michael_00000540_post_disaster": {
+      "image": "train/images/hurricane-michael_00000540_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000540_post_disaster.txt",
+      "n_buildings": 69,
+      "event": "hurricane-michael_00000540_post"
+    },
+    "hurricane-michael_00000548_post_disaster": {
+      "image": "train/images/hurricane-michael_00000548_post_disaster.png",
+      "labels": "train/labels/hurricane-michael_00000548_post_disaster.txt",
+      "n_buildings": 18,
+      "event": "hurricane-michael_00000548_post"
+    },
+    "mexico-earthquake_00000000_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000000_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000000_post_disaster.txt",
+      "n_buildings": 448,
+      "event": "mexico-earthquake_00000000_post"
+    },
+    "mexico-earthquake_00000001_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000001_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000001_post_disaster.txt",
+      "n_buildings": 172,
+      "event": "mexico-earthquake_00000001_post"
+    },
+    "mexico-earthquake_00000003_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000003_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000003_post_disaster.txt",
+      "n_buildings": 932,
+      "event": "mexico-earthquake_00000003_post"
+    },
+    "mexico-earthquake_00000008_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000008_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000008_post_disaster.txt",
+      "n_buildings": 285,
+      "event": "mexico-earthquake_00000008_post"
+    },
+    "mexico-earthquake_00000009_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000009_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000009_post_disaster.txt",
+      "n_buildings": 244,
+      "event": "mexico-earthquake_00000009_post"
+    },
+    "mexico-earthquake_00000011_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000011_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000011_post_disaster.txt",
+      "n_buildings": 196,
+      "event": "mexico-earthquake_00000011_post"
+    },
+    "mexico-earthquake_00000017_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000017_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000017_post_disaster.txt",
+      "n_buildings": 320,
+      "event": "mexico-earthquake_00000017_post"
+    },
+    "mexico-earthquake_00000020_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000020_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000020_post_disaster.txt",
+      "n_buildings": 109,
+      "event": "mexico-earthquake_00000020_post"
+    },
+    "mexico-earthquake_00000021_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000021_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000021_post_disaster.txt",
+      "n_buildings": 283,
+      "event": "mexico-earthquake_00000021_post"
+    },
+    "mexico-earthquake_00000023_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000023_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000023_post_disaster.txt",
+      "n_buildings": 257,
+      "event": "mexico-earthquake_00000023_post"
+    },
+    "mexico-earthquake_00000027_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000027_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000027_post_disaster.txt",
+      "n_buildings": 240,
+      "event": "mexico-earthquake_00000027_post"
+    },
+    "mexico-earthquake_00000029_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000029_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000029_post_disaster.txt",
+      "n_buildings": 325,
+      "event": "mexico-earthquake_00000029_post"
+    },
+    "mexico-earthquake_00000030_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000030_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000030_post_disaster.txt",
+      "n_buildings": 113,
+      "event": "mexico-earthquake_00000030_post"
+    },
+    "mexico-earthquake_00000031_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000031_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000031_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "mexico-earthquake_00000031_post"
+    },
+    "mexico-earthquake_00000032_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000032_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000032_post_disaster.txt",
+      "n_buildings": 48,
+      "event": "mexico-earthquake_00000032_post"
+    },
+    "mexico-earthquake_00000033_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000033_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000033_post_disaster.txt",
+      "n_buildings": 93,
+      "event": "mexico-earthquake_00000033_post"
+    },
+    "mexico-earthquake_00000034_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000034_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000034_post_disaster.txt",
+      "n_buildings": 54,
+      "event": "mexico-earthquake_00000034_post"
+    },
+    "mexico-earthquake_00000037_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000037_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000037_post_disaster.txt",
+      "n_buildings": 292,
+      "event": "mexico-earthquake_00000037_post"
+    },
+    "mexico-earthquake_00000039_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000039_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000039_post_disaster.txt",
+      "n_buildings": 115,
+      "event": "mexico-earthquake_00000039_post"
+    },
+    "mexico-earthquake_00000041_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000041_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000041_post_disaster.txt",
+      "n_buildings": 142,
+      "event": "mexico-earthquake_00000041_post"
+    },
+    "mexico-earthquake_00000042_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000042_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000042_post_disaster.txt",
+      "n_buildings": 343,
+      "event": "mexico-earthquake_00000042_post"
+    },
+    "mexico-earthquake_00000043_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000043_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000043_post_disaster.txt",
+      "n_buildings": 839,
+      "event": "mexico-earthquake_00000043_post"
+    },
+    "mexico-earthquake_00000044_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000044_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000044_post_disaster.txt",
+      "n_buildings": 191,
+      "event": "mexico-earthquake_00000044_post"
+    },
+    "mexico-earthquake_00000047_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000047_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000047_post_disaster.txt",
+      "n_buildings": 247,
+      "event": "mexico-earthquake_00000047_post"
+    },
+    "mexico-earthquake_00000048_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000048_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000048_post_disaster.txt",
+      "n_buildings": 1155,
+      "event": "mexico-earthquake_00000048_post"
+    },
+    "mexico-earthquake_00000055_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000055_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000055_post_disaster.txt",
+      "n_buildings": 210,
+      "event": "mexico-earthquake_00000055_post"
+    },
+    "mexico-earthquake_00000070_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000070_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000070_post_disaster.txt",
+      "n_buildings": 127,
+      "event": "mexico-earthquake_00000070_post"
+    },
+    "mexico-earthquake_00000072_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000072_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000072_post_disaster.txt",
+      "n_buildings": 58,
+      "event": "mexico-earthquake_00000072_post"
+    },
+    "mexico-earthquake_00000078_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000078_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000078_post_disaster.txt",
+      "n_buildings": 272,
+      "event": "mexico-earthquake_00000078_post"
+    },
+    "mexico-earthquake_00000079_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000079_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000079_post_disaster.txt",
+      "n_buildings": 178,
+      "event": "mexico-earthquake_00000079_post"
+    },
+    "mexico-earthquake_00000082_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000082_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000082_post_disaster.txt",
+      "n_buildings": 290,
+      "event": "mexico-earthquake_00000082_post"
+    },
+    "mexico-earthquake_00000085_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000085_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000085_post_disaster.txt",
+      "n_buildings": 305,
+      "event": "mexico-earthquake_00000085_post"
+    },
+    "mexico-earthquake_00000086_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000086_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000086_post_disaster.txt",
+      "n_buildings": 209,
+      "event": "mexico-earthquake_00000086_post"
+    },
+    "mexico-earthquake_00000092_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000092_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000092_post_disaster.txt",
+      "n_buildings": 341,
+      "event": "mexico-earthquake_00000092_post"
+    },
+    "mexico-earthquake_00000093_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000093_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000093_post_disaster.txt",
+      "n_buildings": 90,
+      "event": "mexico-earthquake_00000093_post"
+    },
+    "mexico-earthquake_00000096_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000096_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000096_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "mexico-earthquake_00000096_post"
+    },
+    "mexico-earthquake_00000098_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000098_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000098_post_disaster.txt",
+      "n_buildings": 208,
+      "event": "mexico-earthquake_00000098_post"
+    },
+    "mexico-earthquake_00000100_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000100_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000100_post_disaster.txt",
+      "n_buildings": 458,
+      "event": "mexico-earthquake_00000100_post"
+    },
+    "mexico-earthquake_00000104_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000104_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000104_post_disaster.txt",
+      "n_buildings": 100,
+      "event": "mexico-earthquake_00000104_post"
+    },
+    "mexico-earthquake_00000112_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000112_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000112_post_disaster.txt",
+      "n_buildings": 771,
+      "event": "mexico-earthquake_00000112_post"
+    },
+    "mexico-earthquake_00000114_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000114_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000114_post_disaster.txt",
+      "n_buildings": 23,
+      "event": "mexico-earthquake_00000114_post"
+    },
+    "mexico-earthquake_00000115_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000115_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000115_post_disaster.txt",
+      "n_buildings": 343,
+      "event": "mexico-earthquake_00000115_post"
+    },
+    "mexico-earthquake_00000118_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000118_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000118_post_disaster.txt",
+      "n_buildings": 279,
+      "event": "mexico-earthquake_00000118_post"
+    },
+    "mexico-earthquake_00000127_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000127_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000127_post_disaster.txt",
+      "n_buildings": 270,
+      "event": "mexico-earthquake_00000127_post"
+    },
+    "mexico-earthquake_00000128_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000128_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000128_post_disaster.txt",
+      "n_buildings": 267,
+      "event": "mexico-earthquake_00000128_post"
+    },
+    "mexico-earthquake_00000129_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000129_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000129_post_disaster.txt",
+      "n_buildings": 276,
+      "event": "mexico-earthquake_00000129_post"
+    },
+    "mexico-earthquake_00000136_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000136_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000136_post_disaster.txt",
+      "n_buildings": 113,
+      "event": "mexico-earthquake_00000136_post"
+    },
+    "mexico-earthquake_00000140_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000140_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000140_post_disaster.txt",
+      "n_buildings": 719,
+      "event": "mexico-earthquake_00000140_post"
+    },
+    "mexico-earthquake_00000142_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000142_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000142_post_disaster.txt",
+      "n_buildings": 177,
+      "event": "mexico-earthquake_00000142_post"
+    },
+    "mexico-earthquake_00000143_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000143_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000143_post_disaster.txt",
+      "n_buildings": 515,
+      "event": "mexico-earthquake_00000143_post"
+    },
+    "mexico-earthquake_00000144_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000144_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000144_post_disaster.txt",
+      "n_buildings": 362,
+      "event": "mexico-earthquake_00000144_post"
+    },
+    "mexico-earthquake_00000146_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000146_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000146_post_disaster.txt",
+      "n_buildings": 298,
+      "event": "mexico-earthquake_00000146_post"
+    },
+    "mexico-earthquake_00000150_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000150_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000150_post_disaster.txt",
+      "n_buildings": 26,
+      "event": "mexico-earthquake_00000150_post"
+    },
+    "mexico-earthquake_00000152_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000152_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000152_post_disaster.txt",
+      "n_buildings": 25,
+      "event": "mexico-earthquake_00000152_post"
+    },
+    "mexico-earthquake_00000153_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000153_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000153_post_disaster.txt",
+      "n_buildings": 215,
+      "event": "mexico-earthquake_00000153_post"
+    },
+    "mexico-earthquake_00000160_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000160_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000160_post_disaster.txt",
+      "n_buildings": 188,
+      "event": "mexico-earthquake_00000160_post"
+    },
+    "mexico-earthquake_00000166_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000166_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000166_post_disaster.txt",
+      "n_buildings": 7,
+      "event": "mexico-earthquake_00000166_post"
+    },
+    "mexico-earthquake_00000168_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000168_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000168_post_disaster.txt",
+      "n_buildings": 26,
+      "event": "mexico-earthquake_00000168_post"
+    },
+    "mexico-earthquake_00000171_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000171_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000171_post_disaster.txt",
+      "n_buildings": 407,
+      "event": "mexico-earthquake_00000171_post"
+    },
+    "mexico-earthquake_00000172_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000172_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000172_post_disaster.txt",
+      "n_buildings": 14,
+      "event": "mexico-earthquake_00000172_post"
+    },
+    "mexico-earthquake_00000177_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000177_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000177_post_disaster.txt",
+      "n_buildings": 208,
+      "event": "mexico-earthquake_00000177_post"
+    },
+    "mexico-earthquake_00000184_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000184_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000184_post_disaster.txt",
+      "n_buildings": 351,
+      "event": "mexico-earthquake_00000184_post"
+    },
+    "mexico-earthquake_00000185_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000185_post_disaster.png",
+      "labels": "train/labels/mexico-earthquake_00000185_post_disaster.txt",
+      "n_buildings": 549,
+      "event": "mexico-earthquake_00000185_post"
+    },
+    "midwest-flooding_00000001_post_disaster": {
+      "image": "train/images/midwest-flooding_00000001_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000001_post_disaster.txt",
+      "n_buildings": 143,
+      "event": "midwest-flooding_00000001_post"
+    },
+    "midwest-flooding_00000003_post_disaster": {
+      "image": "train/images/midwest-flooding_00000003_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000003_post_disaster.txt",
+      "n_buildings": 191,
+      "event": "midwest-flooding_00000003_post"
+    },
+    "midwest-flooding_00000012_post_disaster": {
+      "image": "train/images/midwest-flooding_00000012_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000012_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "midwest-flooding_00000012_post"
+    },
+    "midwest-flooding_00000020_post_disaster": {
+      "image": "train/images/midwest-flooding_00000020_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000020_post_disaster.txt",
+      "n_buildings": 148,
+      "event": "midwest-flooding_00000020_post"
+    },
+    "midwest-flooding_00000023_post_disaster": {
+      "image": "train/images/midwest-flooding_00000023_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000023_post_disaster.txt",
+      "n_buildings": 175,
+      "event": "midwest-flooding_00000023_post"
+    },
+    "midwest-flooding_00000027_post_disaster": {
+      "image": "train/images/midwest-flooding_00000027_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000027_post_disaster.txt",
+      "n_buildings": 65,
+      "event": "midwest-flooding_00000027_post"
+    },
+    "midwest-flooding_00000029_post_disaster": {
+      "image": "train/images/midwest-flooding_00000029_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000029_post_disaster.txt",
+      "n_buildings": 281,
+      "event": "midwest-flooding_00000029_post"
+    },
+    "midwest-flooding_00000030_post_disaster": {
+      "image": "train/images/midwest-flooding_00000030_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000030_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "midwest-flooding_00000030_post"
+    },
+    "midwest-flooding_00000041_post_disaster": {
+      "image": "train/images/midwest-flooding_00000041_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000041_post_disaster.txt",
+      "n_buildings": 113,
+      "event": "midwest-flooding_00000041_post"
+    },
+    "midwest-flooding_00000043_post_disaster": {
+      "image": "train/images/midwest-flooding_00000043_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000043_post_disaster.txt",
+      "n_buildings": 67,
+      "event": "midwest-flooding_00000043_post"
+    },
+    "midwest-flooding_00000047_post_disaster": {
+      "image": "train/images/midwest-flooding_00000047_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000047_post_disaster.txt",
+      "n_buildings": 130,
+      "event": "midwest-flooding_00000047_post"
+    },
+    "midwest-flooding_00000054_post_disaster": {
+      "image": "train/images/midwest-flooding_00000054_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000054_post_disaster.txt",
+      "n_buildings": 146,
+      "event": "midwest-flooding_00000054_post"
+    },
+    "midwest-flooding_00000059_post_disaster": {
+      "image": "train/images/midwest-flooding_00000059_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000059_post_disaster.txt",
+      "n_buildings": 231,
+      "event": "midwest-flooding_00000059_post"
+    },
+    "midwest-flooding_00000062_post_disaster": {
+      "image": "train/images/midwest-flooding_00000062_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000062_post_disaster.txt",
+      "n_buildings": 189,
+      "event": "midwest-flooding_00000062_post"
+    },
+    "midwest-flooding_00000066_post_disaster": {
+      "image": "train/images/midwest-flooding_00000066_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000066_post_disaster.txt",
+      "n_buildings": 279,
+      "event": "midwest-flooding_00000066_post"
+    },
+    "midwest-flooding_00000070_post_disaster": {
+      "image": "train/images/midwest-flooding_00000070_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000070_post_disaster.txt",
+      "n_buildings": 72,
+      "event": "midwest-flooding_00000070_post"
+    },
+    "midwest-flooding_00000081_post_disaster": {
+      "image": "train/images/midwest-flooding_00000081_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000081_post_disaster.txt",
+      "n_buildings": 2,
+      "event": "midwest-flooding_00000081_post"
+    },
+    "midwest-flooding_00000084_post_disaster": {
+      "image": "train/images/midwest-flooding_00000084_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000084_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "midwest-flooding_00000084_post"
+    },
+    "midwest-flooding_00000100_post_disaster": {
+      "image": "train/images/midwest-flooding_00000100_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000100_post_disaster.txt",
+      "n_buildings": 19,
+      "event": "midwest-flooding_00000100_post"
+    },
+    "midwest-flooding_00000120_post_disaster": {
+      "image": "train/images/midwest-flooding_00000120_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000120_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "midwest-flooding_00000120_post"
+    },
+    "midwest-flooding_00000145_post_disaster": {
+      "image": "train/images/midwest-flooding_00000145_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000145_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "midwest-flooding_00000145_post"
+    },
+    "midwest-flooding_00000150_post_disaster": {
+      "image": "train/images/midwest-flooding_00000150_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000150_post_disaster.txt",
+      "n_buildings": 2,
+      "event": "midwest-flooding_00000150_post"
+    },
+    "midwest-flooding_00000154_post_disaster": {
+      "image": "train/images/midwest-flooding_00000154_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000154_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "midwest-flooding_00000154_post"
+    },
+    "midwest-flooding_00000157_post_disaster": {
+      "image": "train/images/midwest-flooding_00000157_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000157_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "midwest-flooding_00000157_post"
+    },
+    "midwest-flooding_00000166_post_disaster": {
+      "image": "train/images/midwest-flooding_00000166_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000166_post_disaster.txt",
+      "n_buildings": 40,
+      "event": "midwest-flooding_00000166_post"
+    },
+    "midwest-flooding_00000168_post_disaster": {
+      "image": "train/images/midwest-flooding_00000168_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000168_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "midwest-flooding_00000168_post"
+    },
+    "midwest-flooding_00000173_post_disaster": {
+      "image": "train/images/midwest-flooding_00000173_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000173_post_disaster.txt",
+      "n_buildings": 22,
+      "event": "midwest-flooding_00000173_post"
+    },
+    "midwest-flooding_00000178_post_disaster": {
+      "image": "train/images/midwest-flooding_00000178_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000178_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "midwest-flooding_00000178_post"
+    },
+    "midwest-flooding_00000197_post_disaster": {
+      "image": "train/images/midwest-flooding_00000197_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000197_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "midwest-flooding_00000197_post"
+    },
+    "midwest-flooding_00000201_post_disaster": {
+      "image": "train/images/midwest-flooding_00000201_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000201_post_disaster.txt",
+      "n_buildings": 8,
+      "event": "midwest-flooding_00000201_post"
+    },
+    "midwest-flooding_00000204_post_disaster": {
+      "image": "train/images/midwest-flooding_00000204_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000204_post_disaster.txt",
+      "n_buildings": 17,
+      "event": "midwest-flooding_00000204_post"
+    },
+    "midwest-flooding_00000219_post_disaster": {
+      "image": "train/images/midwest-flooding_00000219_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000219_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "midwest-flooding_00000219_post"
+    },
+    "midwest-flooding_00000228_post_disaster": {
+      "image": "train/images/midwest-flooding_00000228_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000228_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "midwest-flooding_00000228_post"
+    },
+    "midwest-flooding_00000231_post_disaster": {
+      "image": "train/images/midwest-flooding_00000231_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000231_post_disaster.txt",
+      "n_buildings": 2,
+      "event": "midwest-flooding_00000231_post"
+    },
+    "midwest-flooding_00000244_post_disaster": {
+      "image": "train/images/midwest-flooding_00000244_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000244_post_disaster.txt",
+      "n_buildings": 13,
+      "event": "midwest-flooding_00000244_post"
+    },
+    "midwest-flooding_00000247_post_disaster": {
+      "image": "train/images/midwest-flooding_00000247_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000247_post_disaster.txt",
+      "n_buildings": 31,
+      "event": "midwest-flooding_00000247_post"
+    },
+    "midwest-flooding_00000249_post_disaster": {
+      "image": "train/images/midwest-flooding_00000249_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000249_post_disaster.txt",
+      "n_buildings": 24,
+      "event": "midwest-flooding_00000249_post"
+    },
+    "midwest-flooding_00000258_post_disaster": {
+      "image": "train/images/midwest-flooding_00000258_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000258_post_disaster.txt",
+      "n_buildings": 43,
+      "event": "midwest-flooding_00000258_post"
+    },
+    "midwest-flooding_00000270_post_disaster": {
+      "image": "train/images/midwest-flooding_00000270_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000270_post_disaster.txt",
+      "n_buildings": 24,
+      "event": "midwest-flooding_00000270_post"
+    },
+    "midwest-flooding_00000275_post_disaster": {
+      "image": "train/images/midwest-flooding_00000275_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000275_post_disaster.txt",
+      "n_buildings": 24,
+      "event": "midwest-flooding_00000275_post"
+    },
+    "midwest-flooding_00000276_post_disaster": {
+      "image": "train/images/midwest-flooding_00000276_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000276_post_disaster.txt",
+      "n_buildings": 17,
+      "event": "midwest-flooding_00000276_post"
+    },
+    "midwest-flooding_00000290_post_disaster": {
+      "image": "train/images/midwest-flooding_00000290_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000290_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "midwest-flooding_00000290_post"
+    },
+    "midwest-flooding_00000318_post_disaster": {
+      "image": "train/images/midwest-flooding_00000318_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000318_post_disaster.txt",
+      "n_buildings": 2,
+      "event": "midwest-flooding_00000318_post"
+    },
+    "midwest-flooding_00000319_post_disaster": {
+      "image": "train/images/midwest-flooding_00000319_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000319_post_disaster.txt",
+      "n_buildings": 2,
+      "event": "midwest-flooding_00000319_post"
+    },
+    "midwest-flooding_00000328_post_disaster": {
+      "image": "train/images/midwest-flooding_00000328_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000328_post_disaster.txt",
+      "n_buildings": 9,
+      "event": "midwest-flooding_00000328_post"
+    },
+    "midwest-flooding_00000339_post_disaster": {
+      "image": "train/images/midwest-flooding_00000339_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000339_post_disaster.txt",
+      "n_buildings": 10,
+      "event": "midwest-flooding_00000339_post"
+    },
+    "midwest-flooding_00000348_post_disaster": {
+      "image": "train/images/midwest-flooding_00000348_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000348_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "midwest-flooding_00000348_post"
+    },
+    "midwest-flooding_00000356_post_disaster": {
+      "image": "train/images/midwest-flooding_00000356_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000356_post_disaster.txt",
+      "n_buildings": 8,
+      "event": "midwest-flooding_00000356_post"
+    },
+    "midwest-flooding_00000367_post_disaster": {
+      "image": "train/images/midwest-flooding_00000367_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000367_post_disaster.txt",
+      "n_buildings": 38,
+      "event": "midwest-flooding_00000367_post"
+    },
+    "midwest-flooding_00000374_post_disaster": {
+      "image": "train/images/midwest-flooding_00000374_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000374_post_disaster.txt",
+      "n_buildings": 6,
+      "event": "midwest-flooding_00000374_post"
+    },
+    "midwest-flooding_00000376_post_disaster": {
+      "image": "train/images/midwest-flooding_00000376_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000376_post_disaster.txt",
+      "n_buildings": 20,
+      "event": "midwest-flooding_00000376_post"
+    },
+    "midwest-flooding_00000394_post_disaster": {
+      "image": "train/images/midwest-flooding_00000394_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000394_post_disaster.txt",
+      "n_buildings": 16,
+      "event": "midwest-flooding_00000394_post"
+    },
+    "midwest-flooding_00000397_post_disaster": {
+      "image": "train/images/midwest-flooding_00000397_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000397_post_disaster.txt",
+      "n_buildings": 1,
+      "event": "midwest-flooding_00000397_post"
+    },
+    "midwest-flooding_00000400_post_disaster": {
+      "image": "train/images/midwest-flooding_00000400_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000400_post_disaster.txt",
+      "n_buildings": 15,
+      "event": "midwest-flooding_00000400_post"
+    },
+    "midwest-flooding_00000401_post_disaster": {
+      "image": "train/images/midwest-flooding_00000401_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000401_post_disaster.txt",
+      "n_buildings": 7,
+      "event": "midwest-flooding_00000401_post"
+    },
+    "midwest-flooding_00000404_post_disaster": {
+      "image": "train/images/midwest-flooding_00000404_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000404_post_disaster.txt",
+      "n_buildings": 9,
+      "event": "midwest-flooding_00000404_post"
+    },
+    "midwest-flooding_00000410_post_disaster": {
+      "image": "train/images/midwest-flooding_00000410_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000410_post_disaster.txt",
+      "n_buildings": 23,
+      "event": "midwest-flooding_00000410_post"
+    },
+    "midwest-flooding_00000415_post_disaster": {
+      "image": "train/images/midwest-flooding_00000415_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000415_post_disaster.txt",
+      "n_buildings": 7,
+      "event": "midwest-flooding_00000415_post"
+    },
+    "midwest-flooding_00000430_post_disaster": {
+      "image": "train/images/midwest-flooding_00000430_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000430_post_disaster.txt",
+      "n_buildings": 22,
+      "event": "midwest-flooding_00000430_post"
+    },
+    "midwest-flooding_00000433_post_disaster": {
+      "image": "train/images/midwest-flooding_00000433_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000433_post_disaster.txt",
+      "n_buildings": 8,
+      "event": "midwest-flooding_00000433_post"
+    },
+    "midwest-flooding_00000435_post_disaster": {
+      "image": "train/images/midwest-flooding_00000435_post_disaster.png",
+      "labels": "train/labels/midwest-flooding_00000435_post_disaster.txt",
+      "n_buildings": 68,
+      "event": "midwest-flooding_00000435_post"
+    }
+  },
+  "validation": {
+    "hurricane-harvey_00000173_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000173_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000173_post_disaster.txt",
+      "n_buildings": 111,
+      "event": "hurricane-harvey_00000173_post"
+    },
+    "hurricane-harvey_00000308_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000308_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000308_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "hurricane-harvey_00000308_post"
+    },
+    "hurricane-harvey_00000428_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000428_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000428_post_disaster.txt",
+      "n_buildings": 39,
+      "event": "hurricane-harvey_00000428_post"
+    },
+    "hurricane-harvey_00000441_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000441_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000441_post_disaster.txt",
+      "n_buildings": 93,
+      "event": "hurricane-harvey_00000441_post"
+    },
+    "hurricane-michael_00000015_post_disaster": {
+      "image": "test/images/hurricane-michael_00000015_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000015_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "hurricane-michael_00000015_post"
+    },
+    "hurricane-michael_00000082_post_disaster": {
+      "image": "test/images/hurricane-michael_00000082_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000082_post_disaster.txt",
+      "n_buildings": 87,
+      "event": "hurricane-michael_00000082_post"
+    },
+    "hurricane-michael_00000129_post_disaster": {
+      "image": "test/images/hurricane-michael_00000129_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000129_post_disaster.txt",
+      "n_buildings": 122,
+      "event": "hurricane-michael_00000129_post"
+    },
+    "hurricane-michael_00000197_post_disaster": {
+      "image": "test/images/hurricane-michael_00000197_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000197_post_disaster.txt",
+      "n_buildings": 77,
+      "event": "hurricane-michael_00000197_post"
+    },
+    "hurricane-michael_00000203_post_disaster": {
+      "image": "test/images/hurricane-michael_00000203_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000203_post_disaster.txt",
+      "n_buildings": 64,
+      "event": "hurricane-michael_00000203_post"
+    },
+    "hurricane-michael_00000368_post_disaster": {
+      "image": "test/images/hurricane-michael_00000368_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000368_post_disaster.txt",
+      "n_buildings": 97,
+      "event": "hurricane-michael_00000368_post"
+    },
+    "hurricane-michael_00000450_post_disaster": {
+      "image": "test/images/hurricane-michael_00000450_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000450_post_disaster.txt",
+      "n_buildings": 48,
+      "event": "hurricane-michael_00000450_post"
+    },
+    "hurricane-michael_00000545_post_disaster": {
+      "image": "test/images/hurricane-michael_00000545_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000545_post_disaster.txt",
+      "n_buildings": 29,
+      "event": "hurricane-michael_00000545_post"
+    },
+    "mexico-earthquake_00000076_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000076_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000076_post_disaster.txt",
+      "n_buildings": 294,
+      "event": "mexico-earthquake_00000076_post"
+    },
+    "mexico-earthquake_00000117_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000117_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000117_post_disaster.txt",
+      "n_buildings": 1061,
+      "event": "mexico-earthquake_00000117_post"
+    },
+    "mexico-earthquake_00000169_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000169_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000169_post_disaster.txt",
+      "n_buildings": 6,
+      "event": "mexico-earthquake_00000169_post"
+    },
+    "mexico-earthquake_00000183_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000183_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000183_post_disaster.txt",
+      "n_buildings": 522,
+      "event": "mexico-earthquake_00000183_post"
+    },
+    "mexico-earthquake_00000188_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000188_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000188_post_disaster.txt",
+      "n_buildings": 605,
+      "event": "mexico-earthquake_00000188_post"
+    },
+    "mexico-earthquake_00000189_post_disaster": {
+      "image": "test/images/mexico-earthquake_00000189_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000189_post_disaster.txt",
+      "n_buildings": 200,
+      "event": "mexico-earthquake_00000189_post"
+    },
+    "midwest-flooding_00000215_post_disaster": {
+      "image": "test/images/midwest-flooding_00000215_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000215_post_disaster.txt",
+      "n_buildings": 12,
+      "event": "midwest-flooding_00000215_post"
+    },
+    "midwest-flooding_00000302_post_disaster": {
+      "image": "test/images/midwest-flooding_00000302_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000302_post_disaster.txt",
+      "n_buildings": 96,
+      "event": "midwest-flooding_00000302_post"
+    },
+    "midwest-flooding_00000361_post_disaster": {
+      "image": "test/images/midwest-flooding_00000361_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000361_post_disaster.txt",
+      "n_buildings": 53,
+      "event": "midwest-flooding_00000361_post"
+    },
+    "midwest-flooding_00000362_post_disaster": {
+      "image": "test/images/midwest-flooding_00000362_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000362_post_disaster.txt",
+      "n_buildings": 4,
+      "event": "midwest-flooding_00000362_post"
+    },
+    "hurricane-harvey_00000084_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000084_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000084_post_disaster.txt",
+      "n_buildings": 42,
+      "event": "hurricane-harvey_00000084_post"
+    },
+    "hurricane-harvey_00000187_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000187_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000187_post_disaster.txt",
+      "n_buildings": 20,
+      "event": "hurricane-harvey_00000187_post"
+    },
+    "hurricane-harvey_00000222_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000222_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000222_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "hurricane-harvey_00000222_post"
+    },
+    "hurricane-harvey_00000284_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000284_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000284_post_disaster.txt",
+      "n_buildings": 78,
+      "event": "hurricane-harvey_00000284_post"
+    },
+    "hurricane-harvey_00000291_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000291_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000291_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "hurricane-harvey_00000291_post"
+    },
+    "hurricane-harvey_00000333_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000333_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000333_post_disaster.txt",
+      "n_buildings": 63,
+      "event": "hurricane-harvey_00000333_post"
+    },
+    "hurricane-harvey_00000375_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000375_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000375_post_disaster.txt",
+      "n_buildings": 53,
+      "event": "hurricane-harvey_00000375_post"
+    },
+    "hurricane-harvey_00000381_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000381_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000381_post_disaster.txt",
+      "n_buildings": 142,
+      "event": "hurricane-harvey_00000381_post"
+    },
+    "hurricane-harvey_00000384_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000384_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000384_post_disaster.txt",
+      "n_buildings": 339,
+      "event": "hurricane-harvey_00000384_post"
+    },
+    "hurricane-harvey_00000388_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000388_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000388_post_disaster.txt",
+      "n_buildings": 7,
+      "event": "hurricane-harvey_00000388_post"
+    },
+    "hurricane-harvey_00000412_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000412_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000412_post_disaster.txt",
+      "n_buildings": 57,
+      "event": "hurricane-harvey_00000412_post"
+    },
+    "hurricane-harvey_00000422_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000422_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000422_post_disaster.txt",
+      "n_buildings": 292,
+      "event": "hurricane-harvey_00000422_post"
+    },
+    "hurricane-harvey_00000462_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000462_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000462_post_disaster.txt",
+      "n_buildings": 58,
+      "event": "hurricane-harvey_00000462_post"
+    },
+    "hurricane-harvey_00000474_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000474_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000474_post_disaster.txt",
+      "n_buildings": 103,
+      "event": "hurricane-harvey_00000474_post"
+    },
+    "hurricane-harvey_00000484_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000484_post_disaster.png",
+      "labels": "validation/labels/hurricane-harvey_00000484_post_disaster.txt",
+      "n_buildings": 165,
+      "event": "hurricane-harvey_00000484_post"
+    },
+    "hurricane-michael_00000067_post_disaster": {
+      "image": "train/images/hurricane-michael_00000067_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000067_post_disaster.txt",
+      "n_buildings": 83,
+      "event": "hurricane-michael_00000067_post"
+    },
+    "hurricane-michael_00000177_post_disaster": {
+      "image": "train/images/hurricane-michael_00000177_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000177_post_disaster.txt",
+      "n_buildings": 24,
+      "event": "hurricane-michael_00000177_post"
+    },
+    "hurricane-michael_00000207_post_disaster": {
+      "image": "train/images/hurricane-michael_00000207_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000207_post_disaster.txt",
+      "n_buildings": 60,
+      "event": "hurricane-michael_00000207_post"
+    },
+    "hurricane-michael_00000304_post_disaster": {
+      "image": "train/images/hurricane-michael_00000304_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000304_post_disaster.txt",
+      "n_buildings": 153,
+      "event": "hurricane-michael_00000304_post"
+    },
+    "hurricane-michael_00000330_post_disaster": {
+      "image": "train/images/hurricane-michael_00000330_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000330_post_disaster.txt",
+      "n_buildings": 17,
+      "event": "hurricane-michael_00000330_post"
+    },
+    "hurricane-michael_00000341_post_disaster": {
+      "image": "train/images/hurricane-michael_00000341_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000341_post_disaster.txt",
+      "n_buildings": 16,
+      "event": "hurricane-michael_00000341_post"
+    },
+    "hurricane-michael_00000348_post_disaster": {
+      "image": "train/images/hurricane-michael_00000348_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000348_post_disaster.txt",
+      "n_buildings": 35,
+      "event": "hurricane-michael_00000348_post"
+    },
+    "hurricane-michael_00000365_post_disaster": {
+      "image": "train/images/hurricane-michael_00000365_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000365_post_disaster.txt",
+      "n_buildings": 48,
+      "event": "hurricane-michael_00000365_post"
+    },
+    "hurricane-michael_00000406_post_disaster": {
+      "image": "train/images/hurricane-michael_00000406_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000406_post_disaster.txt",
+      "n_buildings": 129,
+      "event": "hurricane-michael_00000406_post"
+    },
+    "hurricane-michael_00000422_post_disaster": {
+      "image": "train/images/hurricane-michael_00000422_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000422_post_disaster.txt",
+      "n_buildings": 111,
+      "event": "hurricane-michael_00000422_post"
+    },
+    "hurricane-michael_00000440_post_disaster": {
+      "image": "train/images/hurricane-michael_00000440_post_disaster.png",
+      "labels": "validation/labels/hurricane-michael_00000440_post_disaster.txt",
+      "n_buildings": 168,
+      "event": "hurricane-michael_00000440_post"
+    },
+    "mexico-earthquake_00000004_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000004_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000004_post_disaster.txt",
+      "n_buildings": 170,
+      "event": "mexico-earthquake_00000004_post"
+    },
+    "mexico-earthquake_00000007_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000007_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000007_post_disaster.txt",
+      "n_buildings": 435,
+      "event": "mexico-earthquake_00000007_post"
+    },
+    "mexico-earthquake_00000019_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000019_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000019_post_disaster.txt",
+      "n_buildings": 249,
+      "event": "mexico-earthquake_00000019_post"
+    },
+    "mexico-earthquake_00000024_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000024_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000024_post_disaster.txt",
+      "n_buildings": 286,
+      "event": "mexico-earthquake_00000024_post"
+    },
+    "mexico-earthquake_00000067_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000067_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000067_post_disaster.txt",
+      "n_buildings": 311,
+      "event": "mexico-earthquake_00000067_post"
+    },
+    "mexico-earthquake_00000105_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000105_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000105_post_disaster.txt",
+      "n_buildings": 146,
+      "event": "mexico-earthquake_00000105_post"
+    },
+    "mexico-earthquake_00000120_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000120_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000120_post_disaster.txt",
+      "n_buildings": 248,
+      "event": "mexico-earthquake_00000120_post"
+    },
+    "mexico-earthquake_00000126_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000126_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000126_post_disaster.txt",
+      "n_buildings": 276,
+      "event": "mexico-earthquake_00000126_post"
+    },
+    "mexico-earthquake_00000141_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000141_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000141_post_disaster.txt",
+      "n_buildings": 57,
+      "event": "mexico-earthquake_00000141_post"
+    },
+    "mexico-earthquake_00000151_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000151_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000151_post_disaster.txt",
+      "n_buildings": 301,
+      "event": "mexico-earthquake_00000151_post"
+    },
+    "mexico-earthquake_00000154_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000154_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000154_post_disaster.txt",
+      "n_buildings": 450,
+      "event": "mexico-earthquake_00000154_post"
+    },
+    "mexico-earthquake_00000164_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000164_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000164_post_disaster.txt",
+      "n_buildings": 23,
+      "event": "mexico-earthquake_00000164_post"
+    },
+    "mexico-earthquake_00000173_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000173_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000173_post_disaster.txt",
+      "n_buildings": 683,
+      "event": "mexico-earthquake_00000173_post"
+    },
+    "mexico-earthquake_00000191_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000191_post_disaster.png",
+      "labels": "validation/labels/mexico-earthquake_00000191_post_disaster.txt",
+      "n_buildings": 359,
+      "event": "mexico-earthquake_00000191_post"
+    },
+    "midwest-flooding_00000018_post_disaster": {
+      "image": "train/images/midwest-flooding_00000018_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000018_post_disaster.txt",
+      "n_buildings": 180,
+      "event": "midwest-flooding_00000018_post"
+    },
+    "midwest-flooding_00000019_post_disaster": {
+      "image": "train/images/midwest-flooding_00000019_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000019_post_disaster.txt",
+      "n_buildings": 50,
+      "event": "midwest-flooding_00000019_post"
+    },
+    "midwest-flooding_00000049_post_disaster": {
+      "image": "train/images/midwest-flooding_00000049_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000049_post_disaster.txt",
+      "n_buildings": 211,
+      "event": "midwest-flooding_00000049_post"
+    },
+    "midwest-flooding_00000096_post_disaster": {
+      "image": "train/images/midwest-flooding_00000096_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000096_post_disaster.txt",
+      "n_buildings": 4,
+      "event": "midwest-flooding_00000096_post"
+    },
+    "midwest-flooding_00000099_post_disaster": {
+      "image": "train/images/midwest-flooding_00000099_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000099_post_disaster.txt",
+      "n_buildings": 4,
+      "event": "midwest-flooding_00000099_post"
+    },
+    "midwest-flooding_00000131_post_disaster": {
+      "image": "train/images/midwest-flooding_00000131_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000131_post_disaster.txt",
+      "n_buildings": 6,
+      "event": "midwest-flooding_00000131_post"
+    },
+    "midwest-flooding_00000175_post_disaster": {
+      "image": "train/images/midwest-flooding_00000175_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000175_post_disaster.txt",
+      "n_buildings": 30,
+      "event": "midwest-flooding_00000175_post"
+    },
+    "midwest-flooding_00000181_post_disaster": {
+      "image": "train/images/midwest-flooding_00000181_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000181_post_disaster.txt",
+      "n_buildings": 32,
+      "event": "midwest-flooding_00000181_post"
+    },
+    "midwest-flooding_00000252_post_disaster": {
+      "image": "train/images/midwest-flooding_00000252_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000252_post_disaster.txt",
+      "n_buildings": 62,
+      "event": "midwest-flooding_00000252_post"
+    },
+    "midwest-flooding_00000269_post_disaster": {
+      "image": "train/images/midwest-flooding_00000269_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000269_post_disaster.txt",
+      "n_buildings": 25,
+      "event": "midwest-flooding_00000269_post"
+    },
+    "midwest-flooding_00000301_post_disaster": {
+      "image": "train/images/midwest-flooding_00000301_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000301_post_disaster.txt",
+      "n_buildings": 74,
+      "event": "midwest-flooding_00000301_post"
+    },
+    "midwest-flooding_00000351_post_disaster": {
+      "image": "train/images/midwest-flooding_00000351_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000351_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "midwest-flooding_00000351_post"
+    },
+    "midwest-flooding_00000389_post_disaster": {
+      "image": "train/images/midwest-flooding_00000389_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000389_post_disaster.txt",
+      "n_buildings": 6,
+      "event": "midwest-flooding_00000389_post"
+    },
+    "midwest-flooding_00000399_post_disaster": {
+      "image": "train/images/midwest-flooding_00000399_post_disaster.png",
+      "labels": "validation/labels/midwest-flooding_00000399_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "midwest-flooding_00000399_post"
+    }
+  },
+  "test": {
+    "hurricane-harvey_00000063_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000063_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000063_post_disaster.txt",
+      "n_buildings": 2,
+      "event": "hurricane-harvey_00000063_post"
+    },
+    "hurricane-harvey_00000064_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000064_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000064_post_disaster.txt",
+      "n_buildings": 9,
+      "event": "hurricane-harvey_00000064_post"
+    },
+    "hurricane-harvey_00000096_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000096_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000096_post_disaster.txt",
+      "n_buildings": 198,
+      "event": "hurricane-harvey_00000096_post"
+    },
+    "hurricane-harvey_00000252_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000252_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000252_post_disaster.txt",
+      "n_buildings": 57,
+      "event": "hurricane-harvey_00000252_post"
+    },
+    "hurricane-harvey_00000328_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000328_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000328_post_disaster.txt",
+      "n_buildings": 47,
+      "event": "hurricane-harvey_00000328_post"
+    },
+    "hurricane-harvey_00000368_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000368_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000368_post_disaster.txt",
+      "n_buildings": 41,
+      "event": "hurricane-harvey_00000368_post"
+    },
+    "hurricane-harvey_00000420_post_disaster": {
+      "image": "test/images/hurricane-harvey_00000420_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000420_post_disaster.txt",
+      "n_buildings": 47,
+      "event": "hurricane-harvey_00000420_post"
+    },
+    "hurricane-michael_00000019_post_disaster": {
+      "image": "test/images/hurricane-michael_00000019_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000019_post_disaster.txt",
+      "n_buildings": 19,
+      "event": "hurricane-michael_00000019_post"
+    },
+    "hurricane-michael_00000031_post_disaster": {
+      "image": "test/images/hurricane-michael_00000031_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000031_post_disaster.txt",
+      "n_buildings": 28,
+      "event": "hurricane-michael_00000031_post"
+    },
+    "hurricane-michael_00000121_post_disaster": {
+      "image": "test/images/hurricane-michael_00000121_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000121_post_disaster.txt",
+      "n_buildings": 151,
+      "event": "hurricane-michael_00000121_post"
+    },
+    "hurricane-michael_00000191_post_disaster": {
+      "image": "test/images/hurricane-michael_00000191_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000191_post_disaster.txt",
+      "n_buildings": 65,
+      "event": "hurricane-michael_00000191_post"
+    },
+    "hurricane-michael_00000436_post_disaster": {
+      "image": "test/images/hurricane-michael_00000436_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000436_post_disaster.txt",
+      "n_buildings": 38,
+      "event": "hurricane-michael_00000436_post"
+    },
+    "hurricane-michael_00000478_post_disaster": {
+      "image": "test/images/hurricane-michael_00000478_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000478_post_disaster.txt",
+      "n_buildings": 97,
+      "event": "hurricane-michael_00000478_post"
+    },
+    "midwest-flooding_00000004_post_disaster": {
+      "image": "test/images/midwest-flooding_00000004_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000004_post_disaster.txt",
+      "n_buildings": 89,
+      "event": "midwest-flooding_00000004_post"
+    },
+    "midwest-flooding_00000122_post_disaster": {
+      "image": "test/images/midwest-flooding_00000122_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000122_post_disaster.txt",
+      "n_buildings": 14,
+      "event": "midwest-flooding_00000122_post"
+    },
+    "midwest-flooding_00000336_post_disaster": {
+      "image": "test/images/midwest-flooding_00000336_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000336_post_disaster.txt",
+      "n_buildings": 36,
+      "event": "midwest-flooding_00000336_post"
+    },
+    "hurricane-harvey_00000008_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000008_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000008_post_disaster.txt",
+      "n_buildings": 40,
+      "event": "hurricane-harvey_00000008_post"
+    },
+    "hurricane-harvey_00000039_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000039_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000039_post_disaster.txt",
+      "n_buildings": 14,
+      "event": "hurricane-harvey_00000039_post"
+    },
+    "hurricane-harvey_00000040_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000040_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000040_post_disaster.txt",
+      "n_buildings": 14,
+      "event": "hurricane-harvey_00000040_post"
+    },
+    "hurricane-harvey_00000204_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000204_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000204_post_disaster.txt",
+      "n_buildings": 37,
+      "event": "hurricane-harvey_00000204_post"
+    },
+    "hurricane-harvey_00000267_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000267_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000267_post_disaster.txt",
+      "n_buildings": 91,
+      "event": "hurricane-harvey_00000267_post"
+    },
+    "hurricane-harvey_00000272_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000272_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000272_post_disaster.txt",
+      "n_buildings": 4,
+      "event": "hurricane-harvey_00000272_post"
+    },
+    "hurricane-harvey_00000302_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000302_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000302_post_disaster.txt",
+      "n_buildings": 29,
+      "event": "hurricane-harvey_00000302_post"
+    },
+    "hurricane-harvey_00000316_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000316_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000316_post_disaster.txt",
+      "n_buildings": 17,
+      "event": "hurricane-harvey_00000316_post"
+    },
+    "hurricane-harvey_00000382_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000382_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000382_post_disaster.txt",
+      "n_buildings": 143,
+      "event": "hurricane-harvey_00000382_post"
+    },
+    "hurricane-harvey_00000423_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000423_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000423_post_disaster.txt",
+      "n_buildings": 58,
+      "event": "hurricane-harvey_00000423_post"
+    },
+    "hurricane-harvey_00000443_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000443_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000443_post_disaster.txt",
+      "n_buildings": 89,
+      "event": "hurricane-harvey_00000443_post"
+    },
+    "hurricane-harvey_00000489_post_disaster": {
+      "image": "train/images/hurricane-harvey_00000489_post_disaster.png",
+      "labels": "test/labels/hurricane-harvey_00000489_post_disaster.txt",
+      "n_buildings": 45,
+      "event": "hurricane-harvey_00000489_post"
+    },
+    "hurricane-michael_00000120_post_disaster": {
+      "image": "train/images/hurricane-michael_00000120_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000120_post_disaster.txt",
+      "n_buildings": 59,
+      "event": "hurricane-michael_00000120_post"
+    },
+    "hurricane-michael_00000146_post_disaster": {
+      "image": "train/images/hurricane-michael_00000146_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000146_post_disaster.txt",
+      "n_buildings": 102,
+      "event": "hurricane-michael_00000146_post"
+    },
+    "hurricane-michael_00000159_post_disaster": {
+      "image": "train/images/hurricane-michael_00000159_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000159_post_disaster.txt",
+      "n_buildings": 103,
+      "event": "hurricane-michael_00000159_post"
+    },
+    "hurricane-michael_00000162_post_disaster": {
+      "image": "train/images/hurricane-michael_00000162_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000162_post_disaster.txt",
+      "n_buildings": 97,
+      "event": "hurricane-michael_00000162_post"
+    },
+    "hurricane-michael_00000187_post_disaster": {
+      "image": "train/images/hurricane-michael_00000187_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000187_post_disaster.txt",
+      "n_buildings": 91,
+      "event": "hurricane-michael_00000187_post"
+    },
+    "hurricane-michael_00000217_post_disaster": {
+      "image": "train/images/hurricane-michael_00000217_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000217_post_disaster.txt",
+      "n_buildings": 79,
+      "event": "hurricane-michael_00000217_post"
+    },
+    "hurricane-michael_00000231_post_disaster": {
+      "image": "train/images/hurricane-michael_00000231_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000231_post_disaster.txt",
+      "n_buildings": 43,
+      "event": "hurricane-michael_00000231_post"
+    },
+    "hurricane-michael_00000253_post_disaster": {
+      "image": "train/images/hurricane-michael_00000253_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000253_post_disaster.txt",
+      "n_buildings": 88,
+      "event": "hurricane-michael_00000253_post"
+    },
+    "hurricane-michael_00000271_post_disaster": {
+      "image": "train/images/hurricane-michael_00000271_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000271_post_disaster.txt",
+      "n_buildings": 53,
+      "event": "hurricane-michael_00000271_post"
+    },
+    "hurricane-michael_00000295_post_disaster": {
+      "image": "train/images/hurricane-michael_00000295_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000295_post_disaster.txt",
+      "n_buildings": 19,
+      "event": "hurricane-michael_00000295_post"
+    },
+    "hurricane-michael_00000465_post_disaster": {
+      "image": "train/images/hurricane-michael_00000465_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000465_post_disaster.txt",
+      "n_buildings": 166,
+      "event": "hurricane-michael_00000465_post"
+    },
+    "hurricane-michael_00000486_post_disaster": {
+      "image": "train/images/hurricane-michael_00000486_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000486_post_disaster.txt",
+      "n_buildings": 16,
+      "event": "hurricane-michael_00000486_post"
+    },
+    "hurricane-michael_00000535_post_disaster": {
+      "image": "train/images/hurricane-michael_00000535_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000535_post_disaster.txt",
+      "n_buildings": 39,
+      "event": "hurricane-michael_00000535_post"
+    },
+    "hurricane-michael_00000542_post_disaster": {
+      "image": "train/images/hurricane-michael_00000542_post_disaster.png",
+      "labels": "test/labels/hurricane-michael_00000542_post_disaster.txt",
+      "n_buildings": 45,
+      "event": "hurricane-michael_00000542_post"
+    },
+    "mexico-earthquake_00000035_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000035_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000035_post_disaster.txt",
+      "n_buildings": 173,
+      "event": "mexico-earthquake_00000035_post"
+    },
+    "mexico-earthquake_00000040_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000040_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000040_post_disaster.txt",
+      "n_buildings": 416,
+      "event": "mexico-earthquake_00000040_post"
+    },
+    "mexico-earthquake_00000066_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000066_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000066_post_disaster.txt",
+      "n_buildings": 26,
+      "event": "mexico-earthquake_00000066_post"
+    },
+    "mexico-earthquake_00000068_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000068_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000068_post_disaster.txt",
+      "n_buildings": 209,
+      "event": "mexico-earthquake_00000068_post"
+    },
+    "mexico-earthquake_00000074_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000074_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000074_post_disaster.txt",
+      "n_buildings": 295,
+      "event": "mexico-earthquake_00000074_post"
+    },
+    "mexico-earthquake_00000075_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000075_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000075_post_disaster.txt",
+      "n_buildings": 44,
+      "event": "mexico-earthquake_00000075_post"
+    },
+    "mexico-earthquake_00000084_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000084_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000084_post_disaster.txt",
+      "n_buildings": 176,
+      "event": "mexico-earthquake_00000084_post"
+    },
+    "mexico-earthquake_00000088_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000088_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000088_post_disaster.txt",
+      "n_buildings": 283,
+      "event": "mexico-earthquake_00000088_post"
+    },
+    "mexico-earthquake_00000089_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000089_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000089_post_disaster.txt",
+      "n_buildings": 340,
+      "event": "mexico-earthquake_00000089_post"
+    },
+    "mexico-earthquake_00000102_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000102_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000102_post_disaster.txt",
+      "n_buildings": 138,
+      "event": "mexico-earthquake_00000102_post"
+    },
+    "mexico-earthquake_00000103_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000103_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000103_post_disaster.txt",
+      "n_buildings": 62,
+      "event": "mexico-earthquake_00000103_post"
+    },
+    "mexico-earthquake_00000107_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000107_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000107_post_disaster.txt",
+      "n_buildings": 576,
+      "event": "mexico-earthquake_00000107_post"
+    },
+    "mexico-earthquake_00000110_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000110_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000110_post_disaster.txt",
+      "n_buildings": 57,
+      "event": "mexico-earthquake_00000110_post"
+    },
+    "mexico-earthquake_00000122_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000122_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000122_post_disaster.txt",
+      "n_buildings": 524,
+      "event": "mexico-earthquake_00000122_post"
+    },
+    "mexico-earthquake_00000132_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000132_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000132_post_disaster.txt",
+      "n_buildings": 111,
+      "event": "mexico-earthquake_00000132_post"
+    },
+    "mexico-earthquake_00000138_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000138_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000138_post_disaster.txt",
+      "n_buildings": 657,
+      "event": "mexico-earthquake_00000138_post"
+    },
+    "mexico-earthquake_00000155_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000155_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000155_post_disaster.txt",
+      "n_buildings": 2,
+      "event": "mexico-earthquake_00000155_post"
+    },
+    "mexico-earthquake_00000159_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000159_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000159_post_disaster.txt",
+      "n_buildings": 136,
+      "event": "mexico-earthquake_00000159_post"
+    },
+    "mexico-earthquake_00000186_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000186_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000186_post_disaster.txt",
+      "n_buildings": 374,
+      "event": "mexico-earthquake_00000186_post"
+    },
+    "mexico-earthquake_00000192_post_disaster": {
+      "image": "train/images/mexico-earthquake_00000192_post_disaster.png",
+      "labels": "test/labels/mexico-earthquake_00000192_post_disaster.txt",
+      "n_buildings": 4,
+      "event": "mexico-earthquake_00000192_post"
+    },
+    "midwest-flooding_00000033_post_disaster": {
+      "image": "train/images/midwest-flooding_00000033_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000033_post_disaster.txt",
+      "n_buildings": 82,
+      "event": "midwest-flooding_00000033_post"
+    },
+    "midwest-flooding_00000076_post_disaster": {
+      "image": "train/images/midwest-flooding_00000076_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000076_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "midwest-flooding_00000076_post"
+    },
+    "midwest-flooding_00000083_post_disaster": {
+      "image": "train/images/midwest-flooding_00000083_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000083_post_disaster.txt",
+      "n_buildings": 4,
+      "event": "midwest-flooding_00000083_post"
+    },
+    "midwest-flooding_00000109_post_disaster": {
+      "image": "train/images/midwest-flooding_00000109_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000109_post_disaster.txt",
+      "n_buildings": 19,
+      "event": "midwest-flooding_00000109_post"
+    },
+    "midwest-flooding_00000125_post_disaster": {
+      "image": "train/images/midwest-flooding_00000125_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000125_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "midwest-flooding_00000125_post"
+    },
+    "midwest-flooding_00000220_post_disaster": {
+      "image": "train/images/midwest-flooding_00000220_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000220_post_disaster.txt",
+      "n_buildings": 6,
+      "event": "midwest-flooding_00000220_post"
+    },
+    "midwest-flooding_00000221_post_disaster": {
+      "image": "train/images/midwest-flooding_00000221_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000221_post_disaster.txt",
+      "n_buildings": 19,
+      "event": "midwest-flooding_00000221_post"
+    },
+    "midwest-flooding_00000242_post_disaster": {
+      "image": "train/images/midwest-flooding_00000242_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000242_post_disaster.txt",
+      "n_buildings": 3,
+      "event": "midwest-flooding_00000242_post"
+    },
+    "midwest-flooding_00000303_post_disaster": {
+      "image": "train/images/midwest-flooding_00000303_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000303_post_disaster.txt",
+      "n_buildings": 20,
+      "event": "midwest-flooding_00000303_post"
+    },
+    "midwest-flooding_00000326_post_disaster": {
+      "image": "train/images/midwest-flooding_00000326_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000326_post_disaster.txt",
+      "n_buildings": 2,
+      "event": "midwest-flooding_00000326_post"
+    },
+    "midwest-flooding_00000340_post_disaster": {
+      "image": "train/images/midwest-flooding_00000340_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000340_post_disaster.txt",
+      "n_buildings": 24,
+      "event": "midwest-flooding_00000340_post"
+    },
+    "midwest-flooding_00000408_post_disaster": {
+      "image": "train/images/midwest-flooding_00000408_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000408_post_disaster.txt",
+      "n_buildings": 180,
+      "event": "midwest-flooding_00000408_post"
+    },
+    "midwest-flooding_00000424_post_disaster": {
+      "image": "train/images/midwest-flooding_00000424_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000424_post_disaster.txt",
+      "n_buildings": 5,
+      "event": "midwest-flooding_00000424_post"
+    },
+    "midwest-flooding_00000436_post_disaster": {
+      "image": "train/images/midwest-flooding_00000436_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000436_post_disaster.txt",
+      "n_buildings": 2,
+      "event": "midwest-flooding_00000436_post"
+    },
+    "midwest-flooding_00000441_post_disaster": {
+      "image": "train/images/midwest-flooding_00000441_post_disaster.png",
+      "labels": "test/labels/midwest-flooding_00000441_post_disaster.txt",
+      "n_buildings": 9,
+      "event": "midwest-flooding_00000441_post"
+    }
+  }
+}

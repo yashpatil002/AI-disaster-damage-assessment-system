@@ -1,0 +1,74 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.ipynb_checkpoints
+
+# ---------------------------------------------------------------------------
+# Environment / credentials - NEVER commit these
+# ---------------------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+kaggle.json
+*.key
+*.pem
+
+# ---------------------------------------------------------------------------
+# Datasets and derived data (regenerate with scripts/download_datasets.py)
+# ---------------------------------------------------------------------------
+data/raw/
+data/processed/
+data/train/
+data/validation/
+data/test/
+data/annotations/xbd_yolo/
+data/annotations/building_crops/
+data/annotations/building_crops_3class/
+!data/README.md
+
+# ---------------------------------------------------------------------------
+# Runtime storage (uploads, results, reports, database, logs)
+# ---------------------------------------------------------------------------
+storage/uploads/
+storage/results/
+storage/reports/
+storage/logs/
+storage/*.db
+storage/*.db-wal
+storage/*.db-shm
+
+# ---------------------------------------------------------------------------
+# Model artefacts - keep the small weights, ignore the training runs
+# ---------------------------------------------------------------------------
+ai_models/**/runs/
+ai_models/**/*.pt.tmp
+ai_models/**/weights/base/
+ai_models/**/weights/*_4class_backup.pt
+ai_models/**/weights/metrics_4class_backup.json
+
+# ---------------------------------------------------------------------------
+# Frontend
+# ---------------------------------------------------------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-error.log*
+
+# ---------------------------------------------------------------------------
+# OS / editors
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

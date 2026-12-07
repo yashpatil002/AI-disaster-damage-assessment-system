@@ -1,0 +1,215 @@
+{
+  "validation": [
+    {
+      "threshold": 0.2,
+      "iou": 0.3692,
+      "dice": 0.5393,
+      "precision": 0.4362,
+      "recall": 0.706,
+      "f1": 0.5393,
+      "accuracy": 0.8191
+    },
+    {
+      "threshold": 0.25,
+      "iou": 0.3794,
+      "dice": 0.5501,
+      "precision": 0.4799,
+      "recall": 0.6443,
+      "f1": 0.5501,
+      "accuracy": 0.8419
+    },
+    {
+      "threshold": 0.3,
+      "iou": 0.3881,
+      "dice": 0.5591,
+      "precision": 0.5121,
+      "recall": 0.6157,
+      "f1": 0.5591,
+      "accuracy": 0.8544
+    },
+    {
+      "threshold": 0.35,
+      "iou": 0.3933,
+      "dice": 0.5646,
+      "precision": 0.5383,
+      "recall": 0.5935,
+      "f1": 0.5646,
+      "accuracy": 0.8627
+    },
+    {
+      "threshold": 0.4,
+      "iou": 0.3962,
+      "dice": 0.5675,
+      "precision": 0.559,
+      "recall": 0.5763,
+      "f1": 0.5675,
+      "accuracy": 0.8683
+    },
+    {
+      "threshold": 0.45,
+      "iou": 0.3961,
+      "dice": 0.5675,
+      "precision": 0.5783,
+      "recall": 0.5571,
+      "f1": 0.5675,
+      "accuracy": 0.8726
+    },
+    {
+      "threshold": 0.5,
+      "iou": 0.393,
+      "dice": 0.5643,
+      "precision": 0.5999,
+      "recall": 0.5327,
+      "f1": 0.5643,
+      "accuracy": 0.8766
+    },
+    {
+      "threshold": 0.55,
+      "iou": 0.3858,
+      "dice": 0.5567,
+      "precision": 0.6214,
+      "recall": 0.5043,
+      "f1": 0.5567,
+      "accuracy": 0.8796
+    },
+    {
+      "threshold": 0.6,
+      "iou": 0.3746,
+      "dice": 0.545,
+      "precision": 0.6414,
+      "recall": 0.4738,
+      "f1": 0.545,
+      "accuracy": 0.8814
+    },
+    {
+      "threshold": 0.65,
+      "iou": 0.3589,
+      "dice": 0.5282,
+      "precision": 0.6607,
+      "recall": 0.44,
+      "f1": 0.5282,
+      "accuracy": 0.8821
+    },
+    {
+      "threshold": 0.7,
+      "iou": 0.3334,
+      "dice": 0.5001,
+      "precision": 0.6792,
+      "recall": 0.3957,
+      "f1": 0.5001,
+      "accuracy": 0.8813
+    }
+  ],
+  "test": [
+    {
+      "threshold": 0.2,
+      "iou": 0.3868,
+      "dice": 0.5578,
+      "precision": 0.4728,
+      "recall": 0.68,
+      "f1": 0.5578,
+      "accuracy": 0.8006
+    },
+    {
+      "threshold": 0.25,
+      "iou": 0.4032,
+      "dice": 0.5747,
+      "precision": 0.5233,
+      "recall": 0.6372,
+      "f1": 0.5747,
+      "accuracy": 0.8255
+    },
+    {
+      "threshold": 0.3,
+      "iou": 0.4043,
+      "dice": 0.5758,
+      "precision": 0.5461,
+      "recall": 0.609,
+      "f1": 0.5758,
+      "accuracy": 0.834
+    },
+    {
+      "threshold": 0.35,
+      "iou": 0.4036,
+      "dice": 0.5751,
+      "precision": 0.5635,
+      "recall": 0.5872,
+      "f1": 0.5751,
+      "accuracy": 0.8395
+    },
+    {
+      "threshold": 0.4,
+      "iou": 0.4026,
+      "dice": 0.5741,
+      "precision": 0.5773,
+      "recall": 0.571,
+      "f1": 0.5741,
+      "accuracy": 0.8433
+    },
+    {
+      "threshold": 0.45,
+      "iou": 0.3997,
+      "dice": 0.5711,
+      "precision": 0.5902,
+      "recall": 0.5532,
+      "f1": 0.5711,
+      "accuracy": 0.8463
+    },
+    {
+      "threshold": 0.5,
+      "iou": 0.3929,
+      "dice": 0.5641,
+      "precision": 0.6024,
+      "recall": 0.5304,
+      "f1": 0.5641,
+      "accuracy": 0.8484
+    },
+    {
+      "threshold": 0.55,
+      "iou": 0.3819,
+      "dice": 0.5527,
+      "precision": 0.6134,
+      "recall": 0.5029,
+      "f1": 0.5527,
+      "accuracy": 0.8494
+    },
+    {
+      "threshold": 0.6,
+      "iou": 0.368,
+      "dice": 0.538,
+      "precision": 0.6253,
+      "recall": 0.4721,
+      "f1": 0.538,
+      "accuracy": 0.85
+    },
+    {
+      "threshold": 0.65,
+      "iou": 0.3514,
+      "dice": 0.52,
+      "precision": 0.6384,
+      "recall": 0.4387,
+      "f1": 0.52,
+      "accuracy": 0.8502
+    },
+    {
+      "threshold": 0.7,
+      "iou": 0.3283,
+      "dice": 0.4944,
+      "precision": 0.6491,
+      "recall": 0.3992,
+      "f1": 0.4944,
+      "accuracy": 0.849
+    }
+  ],
+  "selected_threshold": 0.4,
+  "selection_split": "validation",
+  "test_metrics_at_selected_threshold": {
+    "threshold": 0.4,
+    "iou": 0.4026,
+    "dice": 0.5741,
+    "precision": 0.5773,
+    "recall": 0.571,
+    "f1": 0.5741,
+    "accuracy": 0.8433
+  }
+}

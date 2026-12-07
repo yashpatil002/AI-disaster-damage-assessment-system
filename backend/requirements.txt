@@ -1,0 +1,27 @@
+# Backend runtime requirements
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+pydantic>=2.9,<3
+python-multipart>=0.0.9
+sqlalchemy>=2.0,<3
+reportlab>=4.2,<5
+pillow>=10.3
+
+# AI / computer vision
+torch>=2.4
+torchvision>=0.19
+ultralytics>=8.3
+opencv-python-headless>=4.10
+numpy>=1.26
+scikit-learn>=1.4
+albumentations>=1.4
+
+# Data acquisition
+huggingface-hub>=0.26
+hf-transfer>=0.1
+
+pypdf>=5.0
+
+# Testing
+pytest>=8.0
+httpx>=0.27

@@ -1,0 +1,6 @@
+path: E:/FYP/flood-damage-assessment/data/annotations/xbd_yolo
+train: train/images
+val: validation/images
+test: test/images
+names:
+  0: building
